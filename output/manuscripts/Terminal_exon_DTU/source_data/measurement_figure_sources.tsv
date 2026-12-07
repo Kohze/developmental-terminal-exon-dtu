@@ -1,0 +1,9 @@
+figure	panel	unit	source_tables	width	editable_formats
+measurement_figure	a	Counts pooled across 12 files	G3bp2_by_file.tsv;configurations.tsv	183 mm	PDF and SVG
+measurement_figure	b	Ends within two tissues	G3bp2_by_file.tsv	183 mm	PDF and SVG
+measurement_figure	c	One line per ENCODE file	G3bp2_by_file.tsv	183 mm	PDF and SVG
+measurement_figure	d	Six experiment omissions	g3bp2_weight_decomposition.tsv	183 mm	PDF and SVG
+end_regions	a	5,763 reads with exact internal splicing and a shared terminal boundary	g3bp2_alignment_ends.tsv.gz;g3bp2_polyasite_clusters.tsv	183 mm	PDF and SVG
+end_regions	b	End window, 5 to 250 nt	g3bp2_endpoint_windows.tsv;g3bp2_end_context.tsv	183 mm	PDF and SVG
+end_regions	c	Read counts per file and bulk-atlas interval	g3bp2_polyasite_by_file.tsv;G3bp2_by_file.tsv	183 mm	PDF and SVG
+end_regions	d	Reads per exact genomic end	g3bp2_alignment_ends.tsv.gz;g3bp2_end_context.tsv	183 mm	PDF and SVG

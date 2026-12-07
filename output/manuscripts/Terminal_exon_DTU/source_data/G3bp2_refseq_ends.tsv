@@ -1,0 +1,10 @@
+accession	route	shared_boundary	terminal_mm10	terminal_class	terminal_A_trim
+NM_001359196.1	include	True	92052144	distal	0
+NM_001359197.1	skip	True	92052144	distal	0
+NM_001359195.1	include	True	92052144	distal	0
+NM_011816.4	include	True	92052144	distal	0
+NM_001080794.2	include	True	92052144	distal	0
+NM_001080796.2	skip	True	92052144	distal	0
+NM_001080797.2	include	True	92052144	distal	0
+NM_001080795.2	skip	True	92052144	distal	0
+XM_030254467.1	skip	True	92052155	distal	0

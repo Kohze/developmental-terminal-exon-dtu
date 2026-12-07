@@ -1,0 +1,4 @@
+radius	observed_combinations	absent_combinations	affected_configurations	absent_reads
+0	44	21	14	3804
+50	44	19	14	3795
+100	44	19	14	3795

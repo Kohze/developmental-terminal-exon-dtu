@@ -1,0 +1,129 @@
+experiment	biosample	tissue	age	quant	file	url	signal
+ENCSR000BZI	ENCBS284ENC	liver	14.5	ENCFF804BSP	ENCFF711XSX	https://encode-public.s3.amazonaws.com/2021/04/15/477a9cdb-7a1c-4e40-b9d6-286609557449/ENCFF711XSX.bigWig	minus strand signal of unique reads
+ENCSR000BZI	ENCBS285ENC	liver	14.5	ENCFF349LVP	ENCFF112XAD	https://encode-public.s3.amazonaws.com/2021/04/15/db2f7b19-30ab-4bd0-9b13-8e079e633148/ENCFF112XAD.bigWig	minus strand signal of unique reads
+ENCSR004XCU	ENCBS944KEZ	neural tube	15.5	ENCFF295JIZ	ENCFF633YBL	https://encode-public.s3.amazonaws.com/2021/03/15/f686aebe-8633-44c8-ab73-36cc7db95866/ENCFF633YBL.bigWig	signal of unique reads
+ENCSR004XCU	ENCBS206NRE	neural tube	15.5	ENCFF461CET	ENCFF317LWR	https://encode-public.s3.amazonaws.com/2021/03/15/805b678e-c97c-400c-8b4b-b8697d6772e8/ENCFF317LWR.bigWig	signal of unique reads
+ENCSR020DGG	ENCBS955JPC	heart	16.5	ENCFF867UAU	ENCFF600EOH	https://encode-public.s3.amazonaws.com/2021/03/15/1c2b3069-8206-4645-b617-0293c59c50b5/ENCFF600EOH.bigWig	signal of unique reads
+ENCSR020DGG	ENCBS217XWR	heart	16.5	ENCFF083UOL	ENCFF706CWD	https://encode-public.s3.amazonaws.com/2021/03/15/a938efd4-6dc8-4c94-9279-2e2467012b0b/ENCFF706CWD.bigWig	signal of unique reads
+ENCSR039ADS	ENCBS581DHV	lung	14.5	ENCFF829RAY	ENCFF370AJT	https://encode-public.s3.amazonaws.com/2021/03/15/c54e5569-a141-4d91-a7dc-8aede9f90f17/ENCFF370AJT.bigWig	signal of unique reads
+ENCSR039ADS	ENCBS133FDE	lung	14.5	ENCFF230RKI	ENCFF887HVX	https://encode-public.s3.amazonaws.com/2021/03/15/1e130c68-9e96-4180-b4a4-dd6887c7526e/ENCFF887HVX.bigWig	signal of unique reads
+ENCSR049UJU	ENCBS366XOW	heart	10.5	ENCFF025TXC	ENCFF715GSS	https://encode-public.s3.amazonaws.com/2021/03/15/1ff02367-f1dc-435c-9934-c382e362a2fb/ENCFF715GSS.bigWig	signal of unique reads
+ENCSR049UJU	ENCBS510GHM	heart	10.5	ENCFF454GUC	ENCFF873XFS	https://encode-public.s3.amazonaws.com/2021/03/15/28e38e2f-ea49-4258-b622-f1d44dc764f8/ENCFF873XFS.bigWig	signal of unique reads
+ENCSR062VTB	ENCBS899UOK	kidney	15.5	ENCFF839YFO	ENCFF533ZBZ	https://encode-public.s3.amazonaws.com/2021/03/15/a520a6da-db58-44a1-b4b3-00da11ef13aa/ENCFF533ZBZ.bigWig	signal of unique reads
+ENCSR062VTB	ENCBS924ZKF	kidney	15.5	ENCFF616TNQ	ENCFF644CLX	https://encode-public.s3.amazonaws.com/2021/03/15/a5c1876d-cd35-4197-b81b-1c0358751eff/ENCFF644CLX.bigWig	signal of unique reads
+ENCSR080EVZ	ENCBS156DHU	forebrain	16.5	ENCFF066YST	ENCFF084ZJY	https://encode-public.s3.amazonaws.com/2021/03/15/f0f5eb5d-0f35-4f9f-89bc-1f8491fc60e7/ENCFF084ZJY.bigWig	signal of unique reads
+ENCSR080EVZ	ENCBS512LKA	forebrain	16.5	ENCFF053YGE	ENCFF456WRO	https://encode-public.s3.amazonaws.com/2021/03/15/e4661ab9-3a92-476d-a2d6-10d735efd60f/ENCFF456WRO.bigWig	signal of unique reads
+ENCSR115TWD	ENCBS956BQY	neural tube	13.5	ENCFF561FKL	ENCFF825BVO	https://encode-public.s3.amazonaws.com/2021/03/15/fd4a096c-6a69-429c-af70-c5e1af9a6f3e/ENCFF825BVO.bigWig	signal of unique reads
+ENCSR115TWD	ENCBS549OYR	neural tube	13.5	ENCFF718OUN	ENCFF502RCV	https://encode-public.s3.amazonaws.com/2021/03/15/2cd95a33-98cf-4203-9dd3-8ae41421fb28/ENCFF502RCV.bigWig	signal of unique reads
+ENCSR150CUE	ENCBS452TDN	heart	12.5	ENCFF117SRK	ENCFF740FBB	https://encode-public.s3.amazonaws.com/2021/03/15/235b7005-9ed9-4f45-ae62-84bd3ea59ffd/ENCFF740FBB.bigWig	signal of unique reads
+ENCSR150CUE	ENCBS004ZLN	heart	12.5	ENCFF890DRW	ENCFF424NTK	https://encode-public.s3.amazonaws.com/2021/03/15/7011e2c5-ec03-4b01-8829-47108e10e739/ENCFF424NTK.bigWig	signal of unique reads
+ENCSR160IIN	ENCBS745VOM	forebrain	11.5	ENCFF332FTE	ENCFF527VWZ	https://encode-public.s3.amazonaws.com/2021/03/15/70beee41-a708-4ede-bcb8-df9783dc2249/ENCFF527VWZ.bigWig	signal of unique reads
+ENCSR160IIN	ENCBS720JOH	forebrain	11.5	ENCFF285VYJ	ENCFF687VSF	https://encode-public.s3.amazonaws.com/2021/03/15/3552b8a8-1ba6-4a71-8c35-be7cb4477548/ENCFF687VSF.bigWig	signal of unique reads
+ENCSR185LWM	ENCBS567ABO	forebrain	14.5	ENCFF515ZKT	ENCFF484SND	https://encode-public.s3.amazonaws.com/2021/03/15/2002d7c9-9d9a-4f80-a248-c356c58aa196/ENCFF484SND.bigWig	signal of unique reads
+ENCSR185LWM	ENCBS295MUN	forebrain	14.5	ENCFF739ORC	ENCFF696UFM	https://encode-public.s3.amazonaws.com/2021/03/15/01858b07-8ca5-4245-b096-1e4554e2d2a1/ENCFF696UFM.bigWig	signal of unique reads
+ENCSR216NEG	ENCBS300NIO	limb	14.5	ENCFF057CGC	ENCFF525YIT	https://encode-public.s3.amazonaws.com/2021/03/15/907e2d9c-2571-4bb7-9d28-e706221d9f97/ENCFF525YIT.bigWig	signal of unique reads
+ENCSR216NEG	ENCBS471PIU	limb	14.5	ENCFF167ZYB	ENCFF580ZOD	https://encode-public.s3.amazonaws.com/2021/03/15/5f8d1c88-362b-427f-9cf5-fc6a4471f244/ENCFF580ZOD.bigWig	signal of unique reads
+ENCSR284AMY	ENCBS746POP	liver	11.5	ENCFF262TPS	ENCFF117QWC	https://encode-public.s3.amazonaws.com/2021/03/15/d24e1a14-451e-4f3d-a7ea-efccf12e53fd/ENCFF117QWC.bigWig	signal of unique reads
+ENCSR284AMY	ENCBS522YOW	liver	11.5	ENCFF331SIT	ENCFF130QSM	https://encode-public.s3.amazonaws.com/2021/03/15/5f19bf91-4c4e-4253-9f6c-746d72a6adb8/ENCFF130QSM.bigWig	signal of unique reads
+ENCSR284YKY	ENCBS490ZWZ	heart	13.5	ENCFF237LND	ENCFF475VSW	https://encode-public.s3.amazonaws.com/2021/03/15/80aac9fb-d4f4-4823-9283-e83c838a3cb1/ENCFF475VSW.bigWig	signal of unique reads
+ENCSR284YKY	ENCBS814PLT	heart	13.5	ENCFF499LQY	ENCFF461DBT	https://encode-public.s3.amazonaws.com/2021/03/15/c137c818-af27-4157-8062-0a0e786b3335/ENCFF461DBT.bigWig	signal of unique reads
+ENCSR285WZV	ENCBS436LSH	hindbrain	16.5	ENCFF340DNN	ENCFF155UMX	https://encode-public.s3.amazonaws.com/2021/03/15/3eb9cea4-7052-4da1-8203-d9d11e0906b3/ENCFF155UMX.bigWig	signal of unique reads
+ENCSR285WZV	ENCBS281ZLI	hindbrain	16.5	ENCFF349BDJ	ENCFF162SRI	https://encode-public.s3.amazonaws.com/2021/03/15/c10799f8-cac6-45ba-a6a2-4b75ec09b733/ENCFF162SRI.bigWig	signal of unique reads
+ENCSR290RRR	ENCBS715ONU	stomach	14.5	ENCFF517TJV	ENCFF172NDF	https://encode-public.s3.amazonaws.com/2021/03/15/6a30820d-015e-472d-85d5-7493b174de97/ENCFF172NDF.bigWig	signal of unique reads
+ENCSR290RRR	ENCBS987ARB	stomach	14.5	ENCFF447KKP	ENCFF606TEC	https://encode-public.s3.amazonaws.com/2021/03/15/aa2f70c8-0b7b-4386-83d9-4b732d10b75e/ENCFF606TEC.bigWig	signal of unique reads
+ENCSR304RDL	ENCBS152ONW	forebrain	10.5	ENCFF976SRH	ENCFF377BYA	https://encode-public.s3.amazonaws.com/2021/03/15/50ad274f-c840-4afc-a63e-d3df51195a43/ENCFF377BYA.bigWig	signal of unique reads
+ENCSR304RDL	ENCBS790BBA	forebrain	10.5	ENCFF475ZZD	ENCFF580AHG	https://encode-public.s3.amazonaws.com/2021/03/15/3b7dc52f-e77d-449c-92cd-06f37bbfa1c4/ENCFF580AHG.bigWig	signal of unique reads
+ENCSR307BCA	ENCBS228OBS	midbrain	11.5	ENCFF023ZWN	ENCFF099WCR	https://encode-public.s3.amazonaws.com/2021/03/15/7fc11d53-d560-46d2-ba63-e6bbb8cc4b23/ENCFF099WCR.bigWig	signal of unique reads
+ENCSR307BCA	ENCBS802FTI	midbrain	11.5	ENCFF689LJH	ENCFF908YFY	https://encode-public.s3.amazonaws.com/2021/03/15/5881942d-505a-4e76-839c-6c5ab8f22a77/ENCFF908YFY.bigWig	signal of unique reads
+ENCSR337FYI	ENCBS402TUS	neural tube	11.5	ENCFF587PGQ	ENCFF845QAI	https://encode-public.s3.amazonaws.com/2021/03/15/ddb9a126-ea4f-4093-9063-e030f1a150d6/ENCFF845QAI.bigWig	signal of unique reads
+ENCSR337FYI	ENCBS183YVD	neural tube	11.5	ENCFF707HMV	ENCFF197NSK	https://encode-public.s3.amazonaws.com/2021/03/15/cf12da7e-df0e-42a7-ac8b-6dc8e9f0b5e3/ENCFF197NSK.bigWig	signal of unique reads
+ENCSR343YLB	ENCBS825LGT	midbrain	14.5	ENCFF308VGP	ENCFF409AEZ	https://encode-public.s3.amazonaws.com/2021/03/15/4645cb06-af20-4e0e-9fc4-73375c78d464/ENCFF409AEZ.bigWig	signal of unique reads
+ENCSR343YLB	ENCBS849BXE	midbrain	14.5	ENCFF879HCA	ENCFF599PMH	https://encode-public.s3.amazonaws.com/2021/03/15/f5da2cf2-12bf-43b1-9172-4047140ddf6c/ENCFF599PMH.bigWig	signal of unique reads
+ENCSR347SQR	ENCBS176PGP	limb	13.5	ENCFF727INA	ENCFF862IJF	https://encode-public.s3.amazonaws.com/2021/03/15/bb680268-e361-4600-b5ce-76c2360b563d/ENCFF862IJF.bigWig	signal of unique reads
+ENCSR347SQR	ENCBS896ZED	limb	13.5	ENCFF893SLN	ENCFF818LIM	https://encode-public.s3.amazonaws.com/2021/03/15/7c207772-c1db-4dac-8165-ba94ca3f8369/ENCFF818LIM.bigWig	signal of unique reads
+ENCSR367ZPZ	ENCBS684MLE	midbrain	16.5	ENCFF496JSS	ENCFF369LDA	https://encode-public.s3.amazonaws.com/2021/03/15/7aa19878-cacd-453a-9c44-20ce9ffcff06/ENCFF369LDA.bigWig	signal of unique reads
+ENCSR367ZPZ	ENCBS463JSE	midbrain	16.5	ENCFF946SVQ	ENCFF547IWW	https://encode-public.s3.amazonaws.com/2021/03/15/cde37754-649d-49a4-be6a-a0647519e446/ENCFF547IWW.bigWig	signal of unique reads
+ENCSR370SFB	ENCBS401LLS	intestine	15.5	ENCFF949KXD	ENCFF646UNN	https://encode-public.s3.amazonaws.com/2021/03/15/c89d64a7-1f90-48d5-8154-815bfabf67df/ENCFF646UNN.bigWig	signal of unique reads
+ENCSR370SFB	ENCBS836WEU	intestine	15.5	ENCFF340ZYY	ENCFF983MXD	https://encode-public.s3.amazonaws.com/2021/03/15/a1578feb-913e-4fa5-9d91-43bbd3299566/ENCFF983MXD.bigWig	signal of unique reads
+ENCSR401BSG	ENCBS958AHU	hindbrain	15.5	ENCFF893NWU	ENCFF380MBW	https://encode-public.s3.amazonaws.com/2021/03/15/b49fcb39-9868-470a-959a-a2a2102e2c54/ENCFF380MBW.bigWig	signal of unique reads
+ENCSR401BSG	ENCBS948UKU	hindbrain	15.5	ENCFF533HUN	ENCFF233FWM	https://encode-public.s3.amazonaws.com/2021/03/15/580779b7-a86f-4f18-8803-5d8fe057e787/ENCFF233FWM.bigWig	signal of unique reads
+ENCSR420QTO	ENCBS406RIE	hindbrain	12.5	ENCFF499VXT	ENCFF928OMS	https://encode-public.s3.amazonaws.com/2021/03/15/cd971392-54ae-4e53-9b61-b0712f00f55c/ENCFF928OMS.bigWig	signal of unique reads
+ENCSR420QTO	ENCBS022IBY	hindbrain	12.5	ENCFF722JPK	ENCFF505CCQ	https://encode-public.s3.amazonaws.com/2021/03/15/30bca9de-2921-4547-8924-78fa7e73bf49/ENCFF505CCQ.bigWig	signal of unique reads
+ENCSR448MXQ	ENCBS146FGW	liver	13.5	ENCFF712VMG	ENCFF031DAO	https://encode-public.s3.amazonaws.com/2021/03/15/f6622f4e-5fb9-4bf6-8dfd-2dd9c8bc68d6/ENCFF031DAO.bigWig	signal of unique reads
+ENCSR448MXQ	ENCBS373XWZ	liver	13.5	ENCFF050EDJ	ENCFF234CPT	https://encode-public.s3.amazonaws.com/2021/03/15/c62fee68-f1b1-4aad-8247-6a583d9882da/ENCFF234CPT.bigWig	signal of unique reads
+ENCSR457RRW	ENCBS467HSM	lung	15.5	ENCFF124KMI	ENCFF224MAK	https://encode-public.s3.amazonaws.com/2021/03/15/49e588ec-dc16-4ec4-aabd-7712db925192/ENCFF224MAK.bigWig	signal of unique reads
+ENCSR457RRW	ENCBS217WPC	lung	15.5	ENCFF516QSZ	ENCFF075PJZ	https://encode-public.s3.amazonaws.com/2021/03/15/cad397ae-9825-430b-aeca-30dddad9f268/ENCFF075PJZ.bigWig	signal of unique reads
+ENCSR466KZY	ENCBS243DCE	stomach	16.5	ENCFF361HPT	ENCFF799ZHZ	https://encode-public.s3.amazonaws.com/2021/03/15/42072c61-de04-4ac5-8d5a-4fad1641cabb/ENCFF799ZHZ.bigWig	signal of unique reads
+ENCSR466KZY	ENCBS793TEW	stomach	16.5	ENCFF635RNB	ENCFF240MZD	https://encode-public.s3.amazonaws.com/2021/03/15/467c86c3-2a17-4721-8feb-a280679e45e8/ENCFF240MZD.bigWig	signal of unique reads
+ENCSR504GEG	ENCBS731ALA	kidney	14.5	ENCFF172CWL	ENCFF846JTZ	https://encode-public.s3.amazonaws.com/2021/03/15/7cc68af5-efaf-4896-87b9-cd4cfcd47344/ENCFF846JTZ.bigWig	signal of unique reads
+ENCSR504GEG	ENCBS454WSU	kidney	14.5	ENCFF567RHX	ENCFF269LFF	https://encode-public.s3.amazonaws.com/2021/03/15/37893ea8-7eda-4a4a-a9d3-bf9d751074fe/ENCFF269LFF.bigWig	signal of unique reads
+ENCSR508GWZ	ENCBS405OOH	neural tube	12.5	ENCFF500WZQ	ENCFF369QHZ	https://encode-public.s3.amazonaws.com/2021/03/15/d4c754df-c03f-479f-84ed-122b130e1018/ENCFF369QHZ.bigWig	signal of unique reads
+ENCSR508GWZ	ENCBS254TSW	neural tube	12.5	ENCFF371EQT	ENCFF319VES	https://encode-public.s3.amazonaws.com/2021/03/15/c2a504ba-fb23-43b7-899b-0878296ec5be/ENCFF319VES.bigWig	signal of unique reads
+ENCSR537GNQ	ENCBS519MUD	kidney	16.5	ENCFF881MGA	ENCFF705SAG	https://encode-public.s3.amazonaws.com/2021/03/15/43fa88f1-5764-4695-ae32-51ce5ce40e51/ENCFF705SAG.bigWig	signal of unique reads
+ENCSR537GNQ	ENCBS529OHA	kidney	16.5	ENCFF998PKK	ENCFF383BUV	https://encode-public.s3.amazonaws.com/2021/03/15/0c0a4367-7b5d-4974-a4d5-9d403623153d/ENCFF383BUV.bigWig	signal of unique reads
+ENCSR538WYL	ENCBS764ZZN	embryonic facial prominence	13.5	ENCFF233BWY	ENCFF222WST	https://encode-public.s3.amazonaws.com/2021/03/15/db0b4461-825b-45ff-9b1b-e37943982c5b/ENCFF222WST.bigWig	signal of unique reads
+ENCSR538WYL	ENCBS847MIW	embryonic facial prominence	13.5	ENCFF030TOS	ENCFF849VDD	https://encode-public.s3.amazonaws.com/2021/03/15/58f97be1-5a25-4df3-9fc0-0c31f3951bfb/ENCFF849VDD.bigWig	signal of unique reads
+ENCSR541XZK	ENCBS066IEL	limb	11.5	ENCFF222QFL	ENCFF723OSL	https://encode-public.s3.amazonaws.com/2021/03/15/fbdfaddf-afce-469e-bc76-9f03d89bfbc4/ENCFF723OSL.bigWig	signal of unique reads
+ENCSR541XZK	ENCBS681XPR	limb	11.5	ENCFF047BMV	ENCFF222KKU	https://encode-public.s3.amazonaws.com/2021/03/15/f0e9e6b0-0bc5-4c60-9481-0021653c7520/ENCFF222KKU.bigWig	signal of unique reads
+ENCSR557RMA	ENCBS190ETJ	midbrain	15.5	ENCFF985DWS	ENCFF762UWA	https://encode-public.s3.amazonaws.com/2021/03/15/753586cc-1a99-4c46-a712-146c737002cf/ENCFF762UWA.bigWig	signal of unique reads
+ENCSR557RMA	ENCBS381PEJ	midbrain	15.5	ENCFF948JHU	ENCFF205DZY	https://encode-public.s3.amazonaws.com/2021/03/15/d6a8ab6c-418f-4e19-91f4-713d836e3c79/ENCFF205DZY.bigWig	signal of unique reads
+ENCSR559TRB	ENCBS909QXI	hindbrain	14.5	ENCFF813WDH	ENCFF669KGM	https://encode-public.s3.amazonaws.com/2021/03/15/dd0779c6-7636-46d5-90f4-b707b8286fd5/ENCFF669KGM.bigWig	signal of unique reads
+ENCSR559TRB	ENCBS233QWW	hindbrain	14.5	ENCFF422CCT	ENCFF393WYH	https://encode-public.s3.amazonaws.com/2021/03/15/9fa00846-64cf-4877-9f54-f207d6d76781/ENCFF393WYH.bigWig	signal of unique reads
+ENCSR597UZW	ENCBS595EMK	heart	15.5	ENCFF737DYH	ENCFF921TZJ	https://encode-public.s3.amazonaws.com/2021/03/15/328c4c4e-11bd-4b19-a339-d0beb8cf0b29/ENCFF921TZJ.bigWig	signal of unique reads
+ENCSR597UZW	ENCBS909LOF	heart	15.5	ENCFF940MPM	ENCFF823PMY	https://encode-public.s3.amazonaws.com/2021/03/15/6ae86161-be7e-4619-98a0-8a4571b8c18b/ENCFF823PMY.bigWig	signal of unique reads
+ENCSR611PTP	ENCBS734ENZ	liver	15.5	ENCFF845JUU	ENCFF390LUQ	https://encode-public.s3.amazonaws.com/2021/03/15/e019ca0c-bdba-4d68-9216-7eebd8bb9574/ENCFF390LUQ.bigWig	signal of unique reads
+ENCSR611PTP	ENCBS966PAM	liver	15.5	ENCFF629NXR	ENCFF996HMC	https://encode-public.s3.amazonaws.com/2021/03/15/7ab4e27b-0480-4f1c-b7a4-6a1f929d919b/ENCFF996HMC.bigWig	signal of unique reads
+ENCSR636CWO	ENCBS543BPM	embryonic facial prominence	15.5	ENCFF812AUE	ENCFF080WKU	https://encode-public.s3.amazonaws.com/2021/03/15/496fdc01-3d38-4088-867b-fd61c064111d/ENCFF080WKU.bigWig	signal of unique reads
+ENCSR636CWO	ENCBS900XQR	embryonic facial prominence	15.5	ENCFF212AYM	ENCFF390KUZ	https://encode-public.s3.amazonaws.com/2021/03/15/98879931-1ddc-49f0-ad9c-040957744fda/ENCFF390KUZ.bigWig	signal of unique reads
+ENCSR647QBV	ENCBS974GPH	forebrain	12.5	ENCFF708WTM	ENCFF024JDL	https://encode-public.s3.amazonaws.com/2021/03/15/ac8d3eb6-0f93-47a9-a6bd-d56d46d2867d/ENCFF024JDL.bigWig	signal of unique reads
+ENCSR647QBV	ENCBS617DPG	forebrain	12.5	ENCFF954IIX	ENCFF369FKH	https://encode-public.s3.amazonaws.com/2021/03/15/9218325b-31e6-4168-88d1-f2cfbe301efb/ENCFF369FKH.bigWig	signal of unique reads
+ENCSR648YEP	ENCBS236ISK	liver	12.5	ENCFF346EVS	ENCFF184EFQ	https://encode-public.s3.amazonaws.com/2021/03/15/60b9bd76-a974-4532-bf2e-0b7293a51622/ENCFF184EFQ.bigWig	signal of unique reads
+ENCSR648YEP	ENCBS479VPX	liver	12.5	ENCFF270NMS	ENCFF547JQS	https://encode-public.s3.amazonaws.com/2021/03/15/72943907-f755-42dd-aa8a-f2728aa84fdc/ENCFF547JQS.bigWig	signal of unique reads
+ENCSR691OPQ	ENCBS225RIF	heart	11.5	ENCFF888LSF	ENCFF815URA	https://encode-public.s3.amazonaws.com/2021/03/15/811f8f64-4bc5-4643-b137-81b0b7822bb6/ENCFF815URA.bigWig	signal of unique reads
+ENCSR691OPQ	ENCBS046IMM	heart	11.5	ENCFF562PFC	ENCFF943QBN	https://encode-public.s3.amazonaws.com/2021/03/15/18f4a3e1-b36b-4701-af5d-078ceac9ef95/ENCFF943QBN.bigWig	signal of unique reads
+ENCSR727FHP	ENCBS824QSS	heart	14.5	ENCFF542ZIO	ENCFF679LHL	https://encode-public.s3.amazonaws.com/2021/03/15/0759937c-a5ec-4f2e-b24a-65e9e9759a9c/ENCFF679LHL.bigWig	signal of unique reads
+ENCSR727FHP	ENCBS925AWF	heart	14.5	ENCFF391XWN	ENCFF077HTC	https://encode-public.s3.amazonaws.com/2021/03/15/f093a5bb-824d-4cf8-a023-c6a57fa47aa1/ENCFF077HTC.bigWig	signal of unique reads
+ENCSR750YSX	ENCBS731DGJ	limb	12.5	ENCFF910GEW	ENCFF751EJF	https://encode-public.s3.amazonaws.com/2021/03/15/11d22408-76cd-4a3d-85ae-f81582ef0c94/ENCFF751EJF.bigWig	signal of unique reads
+ENCSR750YSX	ENCBS313XRY	limb	12.5	ENCFF695ZFH	ENCFF693FHM	https://encode-public.s3.amazonaws.com/2021/03/15/51431eba-e973-4292-a0c1-201f3ae02b54/ENCFF693FHM.bigWig	signal of unique reads
+ENCSR752RGN	ENCBS811RMD	forebrain	15.5	ENCFF636UBS	ENCFF604LEL	https://encode-public.s3.amazonaws.com/2021/03/15/06fcffe9-a0ca-4542-aba1-b01f5fbca015/ENCFF604LEL.bigWig	signal of unique reads
+ENCSR752RGN	ENCBS841GER	forebrain	15.5	ENCFF305QDY	ENCFF989SNJ	https://encode-public.s3.amazonaws.com/2021/03/15/81ed26a3-73c3-45ff-a4a5-81e13c5b8566/ENCFF989SNJ.bigWig	signal of unique reads
+ENCSR760TOE	ENCBS199NDR	hindbrain	11.5	ENCFF241SJW	ENCFF844UWJ	https://encode-public.s3.amazonaws.com/2021/03/15/394bd93e-de20-4b7e-8ed6-9d065399ee74/ENCFF844UWJ.bigWig	signal of unique reads
+ENCSR760TOE	ENCBS976DPO	hindbrain	11.5	ENCFF742IXQ	ENCFF247LBN	https://encode-public.s3.amazonaws.com/2021/03/15/f4dc1ddb-a956-4b19-be01-7d142c29cdd1/ENCFF247LBN.bigWig	signal of unique reads
+ENCSR764OPZ	ENCBS491CAX	midbrain	10.5	ENCFF041BRP	ENCFF686AKO	https://encode-public.s3.amazonaws.com/2021/03/15/269caaaa-2962-4a14-925f-a319d1fa6211/ENCFF686AKO.bigWig	signal of unique reads
+ENCSR764OPZ	ENCBS613YYL	midbrain	10.5	ENCFF806NFU	ENCFF796BFV	https://encode-public.s3.amazonaws.com/2021/03/15/4332419c-2151-4f3c-a120-624d005fffac/ENCFF796BFV.bigWig	signal of unique reads
+ENCSR792RJV	ENCBS185VNZ	midbrain	13.5	ENCFF024PZO	ENCFF304NKC	https://encode-public.s3.amazonaws.com/2021/03/15/b2b4ea35-545a-44a3-a1f2-755fbbb01680/ENCFF304NKC.bigWig	signal of unique reads
+ENCSR792RJV	ENCBS725LVX	midbrain	13.5	ENCFF211ICQ	ENCFF877OIK	https://encode-public.s3.amazonaws.com/2021/03/15/9d0b2a2a-0d5f-42d7-9d2c-85155ee8f609/ENCFF877OIK.bigWig	signal of unique reads
+ENCSR809VYL	ENCBS938XWJ	embryonic facial prominence	10.5	ENCFF768JLZ	ENCFF566YKN	https://encode-public.s3.amazonaws.com/2021/03/15/73fcd613-d1b0-4f40-8718-490dd71a4dfc/ENCFF566YKN.bigWig	signal of unique reads
+ENCSR809VYL	ENCBS199YOQ	embryonic facial prominence	10.5	ENCFF095WIG	ENCFF197MAJ	https://encode-public.s3.amazonaws.com/2021/03/15/00506d2b-34bb-4945-ae5a-448169ac1789/ENCFF197MAJ.bigWig	signal of unique reads
+ENCSR823VEE	ENCBS776GWF	embryonic facial prominence	14.5	ENCFF964SJN	ENCFF335UMY	https://encode-public.s3.amazonaws.com/2021/03/15/15c5d5e2-347f-4ab6-8af7-8b51208fc75e/ENCFF335UMY.bigWig	signal of unique reads
+ENCSR823VEE	ENCBS903HZW	embryonic facial prominence	14.5	ENCFF153HGU	ENCFF561NBF	https://encode-public.s3.amazonaws.com/2021/03/15/1521ffbb-bbac-4c8a-98e7-70cbad408c6c/ENCFF561NBF.bigWig	signal of unique reads
+ENCSR826HIQ	ENCBS236CDJ	liver	16.5	ENCFF397NEQ	ENCFF588ORC	https://encode-public.s3.amazonaws.com/2021/03/15/07e17e97-d876-4c43-9b66-e6adba8db599/ENCFF588ORC.bigWig	signal of unique reads
+ENCSR826HIQ	ENCBS279BWR	liver	16.5	ENCFF558RCQ	ENCFF162QMG	https://encode-public.s3.amazonaws.com/2021/03/15/62331f32-d3f8-42ae-9d66-cd89be8721fa/ENCFF162QMG.bigWig	signal of unique reads
+ENCSR830IVQ	ENCBS735QNY	limb	15.5	ENCFF465JZI	ENCFF814UQP	https://encode-public.s3.amazonaws.com/2021/03/15/6d0d3297-4cff-4fe7-914a-5f84a7ab6f26/ENCFF814UQP.bigWig	signal of unique reads
+ENCSR830IVQ	ENCBS696JKV	limb	15.5	ENCFF102YJO	ENCFF177VZQ	https://encode-public.s3.amazonaws.com/2021/03/15/d06c6c3b-da6c-4c8c-97c8-af5e90058a70/ENCFF177VZQ.bigWig	signal of unique reads
+ENCSR848GST	ENCBS856EWN	intestine	16.5	ENCFF382ANC	ENCFF150IZB	https://encode-public.s3.amazonaws.com/2021/03/24/e168a5f8-7645-4239-a7c1-945f1f9b48b5/ENCFF150IZB.bigWig	signal of unique reads
+ENCSR848GST	ENCBS072GMU	intestine	16.5	ENCFF094JPZ	ENCFF284PTI	https://encode-public.s3.amazonaws.com/2021/03/24/515805b8-1ff5-4017-a5e0-ff7f43b48fed/ENCFF284PTI.bigWig	signal of unique reads
+ENCSR848HOX	ENCBS141GPQ	embryonic facial prominence	11.5	ENCFF823QLV	ENCFF391KZF	https://encode-public.s3.amazonaws.com/2021/03/24/84d3c54d-bf76-4881-835e-4d0b6892a002/ENCFF391KZF.bigWig	signal of unique reads
+ENCSR848HOX	ENCBS468NAL	embryonic facial prominence	11.5	ENCFF287GZF	ENCFF239LVM	https://encode-public.s3.amazonaws.com/2021/03/24/3774e59e-5cf4-4b25-9b21-24baf4a04346/ENCFF239LVM.bigWig	signal of unique reads
+ENCSR851HEC	ENCBS047UII	embryonic facial prominence	12.5	ENCFF366GHS	ENCFF210SHO	https://encode-public.s3.amazonaws.com/2021/03/24/6b2d890c-9d26-42ad-b187-1cf4fdb1a2fb/ENCFF210SHO.bigWig	signal of unique reads
+ENCSR851HEC	ENCBS399GYO	embryonic facial prominence	12.5	ENCFF926MTY	ENCFF751FBV	https://encode-public.s3.amazonaws.com/2021/03/24/5555b174-18ac-466f-813f-22aeb9167964/ENCFF751FBV.bigWig	signal of unique reads
+ENCSR867YNV	ENCBS314UPI	liver	14.5	ENCFF572VEI	ENCFF927QNP	https://encode-public.s3.amazonaws.com/2021/03/24/a3806a35-da97-4647-a1c1-f240cfed785f/ENCFF927QNP.bigWig	signal of unique reads
+ENCSR867YNV	ENCBS237YNZ	liver	14.5	ENCFF081VLR	ENCFF312XSF	https://encode-public.s3.amazonaws.com/2021/03/24/db412a25-7786-4510-b53b-72f83e996534/ENCFF312XSF.bigWig	signal of unique reads
+ENCSR906YQZ	ENCBS915SZN	stomach	15.5	ENCFF555DIF	ENCFF527IMQ	https://encode-public.s3.amazonaws.com/2021/03/24/2c800c49-b831-416e-886a-44f70b01e4f8/ENCFF527IMQ.bigWig	signal of unique reads
+ENCSR906YQZ	ENCBS355TAQ	stomach	15.5	ENCFF335QVN	ENCFF835KFO	https://encode-public.s3.amazonaws.com/2021/03/24/7b978b6c-dc73-4276-8141-aafe87cb3517/ENCFF835KFO.bigWig	signal of unique reads
+ENCSR908JWT	ENCBS309WCU	midbrain	12.5	ENCFF358DBN	ENCFF711HUC	https://encode-public.s3.amazonaws.com/2021/03/24/58020070-6db9-4064-abf4-8fc98ae7c65c/ENCFF711HUC.bigWig	signal of unique reads
+ENCSR908JWT	ENCBS280TPA	midbrain	12.5	ENCFF061ZYG	ENCFF496CSL	https://encode-public.s3.amazonaws.com/2021/03/24/94f4a7ce-c11f-47a4-a755-8798b04174a9/ENCFF496CSL.bigWig	signal of unique reads
+ENCSR921PRX	ENCBS052EWC	hindbrain	13.5	ENCFF602PCE	ENCFF830QLY	https://encode-public.s3.amazonaws.com/2021/03/24/b1721f21-c481-4fc6-b25c-4608db8c150e/ENCFF830QLY.bigWig	signal of unique reads
+ENCSR921PRX	ENCBS296PIR	hindbrain	13.5	ENCFF314NQV	ENCFF046OKC	https://encode-public.s3.amazonaws.com/2021/03/24/c5d8192e-840b-4148-b893-382053c38f6b/ENCFF046OKC.bigWig	signal of unique reads
+ENCSR928OXI	ENCBS431CVS	neural tube	14.5	ENCFF367ZSJ	ENCFF042EBZ	https://encode-public.s3.amazonaws.com/2021/03/24/1304b0fb-4605-4237-b5bb-8cecae8998cd/ENCFF042EBZ.bigWig	signal of unique reads
+ENCSR928OXI	ENCBS883PNF	neural tube	14.5	ENCFF450ZWO	ENCFF487SRQ	https://encode-public.s3.amazonaws.com/2021/03/24/51dae2a5-cf53-4541-8711-0c12fdec025e/ENCFF487SRQ.bigWig	signal of unique reads
+ENCSR932TRU	ENCBS110AZU	intestine	14.5	ENCFF432YCE	ENCFF893AZR	https://encode-public.s3.amazonaws.com/2021/03/24/c10b6d5f-f2f3-4a70-9052-5228c1c33cb4/ENCFF893AZR.bigWig	signal of unique reads
+ENCSR932TRU	ENCBS475HQA	intestine	14.5	ENCFF826JOK	ENCFF576XQC	https://encode-public.s3.amazonaws.com/2021/03/24/005d6283-3b21-4903-8ced-81108ad7d7b2/ENCFF576XQC.bigWig	signal of unique reads
+ENCSR943LKA	ENCBS626UIA	hindbrain	10.5	ENCFF838NRJ	ENCFF078POD	https://encode-public.s3.amazonaws.com/2021/03/24/2fb35f10-1d60-435f-8cae-74de8b5b6531/ENCFF078POD.bigWig	signal of unique reads
+ENCSR943LKA	ENCBS723QMZ	hindbrain	10.5	ENCFF790XSJ	ENCFF714GSC	https://encode-public.s3.amazonaws.com/2021/03/24/c1a096d4-64f9-4d22-b93a-757a9c85c055/ENCFF714GSC.bigWig	signal of unique reads
+ENCSR968QHO	ENCBS844FSC	limb	10.5	ENCFF223SRS	ENCFF403BPJ	https://encode-public.s3.amazonaws.com/2021/03/24/4c46e953-d8f7-474a-b20a-4bd0f1eae913/ENCFF403BPJ.bigWig	signal of unique reads
+ENCSR968QHO	ENCBS892NXC	limb	10.5	ENCFF791BDY	ENCFF333AEH	https://encode-public.s3.amazonaws.com/2021/03/24/64c73c35-5cda-49e1-b68f-05fcc5f37979/ENCFF333AEH.bigWig	signal of unique reads
+ENCSR970EWM	ENCBS273RVL	forebrain	13.5	ENCFF563ELE	ENCFF303UCM	https://encode-public.s3.amazonaws.com/2021/03/24/e2b39734-8e0b-4365-bca1-60d3544fa76f/ENCFF303UCM.bigWig	signal of unique reads
+ENCSR970EWM	ENCBS793ZRY	forebrain	13.5	ENCFF407QTH	ENCFF137ONR	https://encode-public.s3.amazonaws.com/2021/03/24/2dbf08ca-e65c-46c2-8f91-bd3e7306fb8c/ENCFF137ONR.bigWig	signal of unique reads
+ENCSR992WBR	ENCBS377RBN	lung	16.5	ENCFF745JBA	ENCFF678XDF	https://encode-public.s3.amazonaws.com/2021/03/24/1996d6f9-8652-4c1b-ad90-0692850f9a65/ENCFF678XDF.bigWig	signal of unique reads
+ENCSR992WBR	ENCBS833ZFI	lung	16.5	ENCFF620ZUC	ENCFF805ICO	https://encode-public.s3.amazonaws.com/2021/03/24/2f6a2004-9843-4000-a862-dce3717ec1a7/ENCFF805ICO.bigWig	signal of unique reads

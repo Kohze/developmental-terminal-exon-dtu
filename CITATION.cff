@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: Please cite the accompanying manuscript when using this research.
+title: Distinguishing internal splice choice from RNA end usage in developmental transcript
+  switching — data and code
+type: dataset
+authors: &id001
+- given-names: Robin
+  family-names: Gounder
+  affiliation: Vaionex Corporation
+  email: robin@vaionex.com
+- given-names: Samuel
+  family-names: Schmidt
+  affiliation: Vaionex Corporation and Cornell University
+keywords:
+- differential transcript usage
+- alternative splicing
+- alternative polyadenylation
+- long-read RNA sequencing
+- mouse development
+- G3bp2
+repository-code: https://github.com/Kohze/developmental-terminal-exon-dtu
+preferred-citation:
+  type: unpublished
+  title: Distinguishing internal splice choice from RNA end usage in developmental
+    transcript switching
+  authors: *id001
+  year: 2026
+  url: https://github.com/Kohze/developmental-terminal-exon-dtu

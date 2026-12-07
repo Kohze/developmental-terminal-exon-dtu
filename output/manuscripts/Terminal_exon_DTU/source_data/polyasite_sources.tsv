@@ -1,0 +1,3 @@
+version	url	sha256	clusters
+2.0	https://polyasite.unibas.ch/download/atlas/2.0/GRCm38.96/atlas.clusters.2.0.GRCm38.96.bed.gz	67656473acedc417880b3f7444de7f2298d4d9b458274255c64183af5bd5c4c4	301006
+3.0	https://polyasite.unibas.ch/download/atlas/3.0/GRCm38.GENCODE_M25/atlas.clusters.3.0.GRCm38.GENCODE_M25.bed.gz	f3ec3f26cb4f6d3389cbe1c72c18565a8570e104f699bb8f708a33a1932f86d5	1750661
