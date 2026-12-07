@@ -137,6 +137,9 @@ The six configurations with both routes at both aligned ends constitute a lower 
 
 ## Methods and reproducibility
 
+**Data and code availability.** Figure source data, analysis scripts and supplementary material are available at  
+[https://github.com/Kohze/developmental-terminal-exon-dtu](https://github.com/Kohze/developmental-terminal-exon-dtu).
+
 Coordinates are GENCODE mouse M21 on GRCm38. Exons were converted from one-based closed to zero-based half-open intervals. Distances were calculated in transcript orientation. Common and extended windows were trimmed at each edge by the smaller of 75 nt and 10% of window length. Exact coverage was averaged across bases, filling absent signal with zero. Ratios were formed only for positive common coverage. Opposite-strand signal tracks were excluded. Junctions used inclusion divided by inclusion plus direct bypass on each anchor, oriented to the route predicted in the distal transcript model. Per-library primary filters required gene TPM ≥1 and ≥20 informative reads on each anchor. An age mean required two eligible specimens, and comparisons used adjacent age codes within the same tissue. We report Spearman coefficients and retain sensitivity results in the code.
 
 BAM analysis accepted primary mapped records with mapping quality ≥30, excluding secondary and supplementary alignments, duplicates and failed quality checks. Both inclusion gaps or the direct bypass required at least eight adjacent aligned bases on each side. The terminal splice boundary had to agree exactly, and the strand-oriented aligned end had to fall within 50 nt of the annotated end. Sequence orientation was taken from the event; this pipeline does not require independent transcript-strand tags. A terminal soft clip of at least ten bases, at least eight of the adjacent ten consistent with poly(A/T), was a separate sensitivity check. File-specific counts were assessed before pooling. [ENCODE gastrocnemius](https://www.encodeproject.org/experiments/ENCSR734WEK/) · [ENCODE hippocampus](https://www.encodeproject.org/experiments/ENCSR926OGQ/) · [AllInfo archive](https://data.nemoarchive.org/biccn/grant/rf1_tilgner/tilgner/transcriptome/scell/oxford_nanopore/mouse/processed/other/)
@@ -202,7 +205,7 @@ Transcript model accessions and strand-oriented terminal positions are given bel
 | ENCFF691USV | ENCSR754VEZ | 643461 | e0d5ae290f863cbe6ab7d67311a4db09 |
 | ENCFF690TKD | ENCSR734WEK | 966949 | f2cf2a41dee8975a447c693d9b38dc58 |
 
-The [study repository](https://github.com/Kohze/developmental-terminal-exon-dtu) contains the figure source data, analysis scripts and supplementary material. The accompanying scripts run from the project root and use the existing GENCODE annotation, developmental specimen and transcript manifests, and the 12 verified ENCODE BAM files. The file-stratified analysis embeds the per-file four-cell counts to make its calculations independent of a repeat download.
+The accompanying scripts run from the project root and use the existing GENCODE annotation, developmental specimen and transcript manifests, and the 12 verified ENCODE BAM files. The file-stratified analysis embeds the per-file four-cell counts to make its calculations independent of a repeat download.
 
 Supplementary Figures S1–S17 show the bulk contrasts and individual long-read libraries for each primary configuration. Zero cells and configurations with no eligible bulk contrasts are retained.
 
