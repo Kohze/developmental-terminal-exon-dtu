@@ -26,6 +26,6 @@ python -B output/manuscripts/Terminal_exon_DTU/code/render_article.py Terminal_e
 
 measurement_analysis.py rebuilds the five-study measurement audits when invoked without an argument. For this paper, the command above uses only its deposited tables. Brain-specific coding and flank analyses have their own scripts. The terminal-end BAM parser and PolyASite comparison preserve individual continuous end coordinates and atlas intervals. [Source tables and figure specifications](source_data/measurement_figure_sources.tsv) identify the files underlying each new panel. The main figures are editable 183-mm vector PDFs and SVGs.
 
-The Python layout tools use pandas, NumPy, matplotlib, markdown, Beautiful Soup and tabulate. LuaLaTeX uses fontspec with Cambria and Calibri. Both TeX sources and vector figures are included. The appendix reports the specimen and event subsets discussed in the text. Electronic tables retain their full precision.
+The Python layout tools use pandas, NumPy, matplotlib, markdown, Beautiful Soup and tabulate. The article uses Times New Roman with TeX Gyre Termes as its fallback. The supplementary tables use Cambria and Calibri. Both TeX sources and vector figures are included. The appendix reports the specimen and event subsets discussed in the text. Electronic tables retain their full precision.
 
 SHA256SUMS.txt inventories the delivered files relative to this directory.

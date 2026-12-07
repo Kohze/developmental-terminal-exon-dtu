@@ -1,35 +1,32 @@
 \documentclass[11pt,a4paper]{article}
-\usepackage[margin=24mm,top=22mm,bottom=22mm]{geometry}
+\usepackage[margin=26mm]{geometry}
 \usepackage{fontspec}
-\setmainfont{Cambria}
-\setsansfont{Calibri}
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{TeX Gyre Termes}}
+
 \usepackage{graphicx,booktabs,longtable,array,ragged2e,float,xcolor,hyperref,placeins,needspace}
 \definecolor{ink}{HTML}{213E50}
-\hypersetup{colorlinks=true,urlcolor=ink,linkcolor=ink}
+\hypersetup{hidelinks}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{5pt plus 1pt minus 1pt}
 \setlength{\emergencystretch}{3em}
 \renewcommand{\arraystretch}{1.13}
 \raggedbottom
+\title{Distinguishing internal splice choice from RNA end usage in developmental transcript switching}
+\author{Robin Gounder\textsuperscript{1}, Samuel Schmidt\textsuperscript{1,2}\\[3pt]
+{\small \textsuperscript{1}Vaionex Corporation}\\
+{\small \textsuperscript{2}Cornell University}\\
+{\small Correspondence: \href{mailto:robin@vaionex.com}{robin\allowbreak{}@vaio\allowbreak{}nex.c\allowbreak{}om}}}
+\date{7 December 2026}
 \hypersetup{pdftitle={Distinguishing internal splice choice from RNA end usage in developmental transcript switching},pdfauthor={Robin Gounder and Samuel Schmidt},pdfkeywords={differential transcript usage, alternative splicing, alternative polyadenylation, long-read RNA sequencing, mouse development, G3bp2}}
 \begin{document}
 
-{\sffamily\bfseries\color{ink}\fontsize{22}{25}\selectfont Distinguishing internal splice choice from RNA end usage in developmental transcript switching\par}\vspace{6pt}
-Robin Gounder\textsuperscript{1}, Samuel Schmidt\textsuperscript{1,2}\newline{}
-\textsuperscript{1}Vaionex Corporation · \textsuperscript{2}Cornell University\newline{}
-Correspondence: \href{mailto:robin@vaionex.com}{robin\allowbreak{}@vaio\allowbreak{}nex.c\allowbreak{}om}\newline{}
-7 December 2026
-
-\Needspace{7\baselineskip}
-\pdfbookmark[1]{Abstract}{section1}
-\Needspace{4\baselineskip}\section*{Abstract}
+\maketitle
+\begin{abstract}\bfseries
 Annotated transcripts can differ at an internal cassette and at the end of the last exon. A developmental change in estimated transcript usage therefore leaves two distinct questions. Which feature follows the estimated change across tissues? Which combinations occur on individual RNAs? We screened 224 cassette contexts with direct junction support. Among 137 exact event\allowbreak{}–tran\allowbreak{}scrip\allowbreak{}t-pai\allowbreak{}r configurations, 17 combined an internal splice difference with two nested last-exon ends separated by at least 500 nt. Terminal coverage tracked developmental transcript estimates closely at some loci and weakly at others. Across eight visual-cortex libraries, both internal routes occurred at the same proximal end in every one of six configurations with qualifying molecules. Independently, 12 ENCODE long-read alignment files supported all four combinations in six primary configurations when pooled. For \emph{G3bp2}, all four occurred in each of the 12 files and ten files contained at least five reads per combination. Only 16 of 204 confi\allowbreak{}gurat\allowbreak{}ion–f\allowbreak{}ile pairs had enough observations at both ends and on both splice routes to accommodate five reads in every combination. Ten met that threshold, all at \emph{G3bp2}. Curated RefSeq transcripts independently documented both distal routes. The odds ratio for inclusion at the distal versus proximal aligned end was 0.50 after pooling reads and 0.91 after stratification by file. A change in tissue composition accounted for −11.54 points of the −12.8\allowbreak{}8-poi\allowbreak{}nt pooled end difference. End-resolved recounting identified 335 reads at a third processing region supported by nine bulk 3′-end protocols. Both splice routes occurred there in 11 of 12 files. A pair of transcript models therefore captures only part of the end and splice diversity at this locus.
-
-\textbf{Keywords} differential transcript usage, alternative splicing, alternative polyadenylation, long-read RNA sequencing, mouse development, G3bp2.
-
-\FloatBarrier
+\end{abstract}
+\noindent\textbf{Keywords}\quad differential transcript usage, alternative splicing, alternative polyadenylation, long-read RNA sequencing, mouse development, G3bp2.
 \Needspace{7\baselineskip}
-\pdfbookmark[1]{Introduction}{section2}
+\pdfbookmark[1]{Introduction}{section1}
 \Needspace{4\baselineskip}\section*{Introduction}
 An annotated transcript is a joint model of its start, internal junction chain and end. Models that differ in two features can exchange rank even when the features vary independently in cells. A short read spanning a cassette boundary supplies direct information about local splicing. A short read in the extended region of a terminal exon supplies information about transcription beyond a proximal end. Neither read phases the features on the same RNA. Long reads can phase them, provided that each molecule spans the cassette, the shared last-exon boundary and the end under study.
 
@@ -53,13 +50,13 @@ Reference models & GENCODE M21 transcript or individual RefSeq cDNA & Whether an
 \endgroup
 \FloatBarrier
 \Needspace{7\baselineskip}
-\pdfbookmark[1]{A structural screen independent of terminal coverage}{section3}
+\pdfbookmark[1]{A structural screen independent of terminal coverage}{section2}
 \Needspace{4\baselineskip}\section*{A structural screen independent of terminal coverage}
 The catalogue contained 224 distinct internal cassette contexts. At 131 contexts the old and new annotated models specified opposite routes through the same cassette, yielding 137 unique configurations after collapsing repeated tissue observations of the same event and unordered transcript pair. We required an identical strand-aware upstream boundary of the last exon and at least 500 nt between the two annotated ends. Seventeen configurations in 16 genes met these requirements (17/137, 12.4\%). Two \emph{Adgrl2} cassettes share the same transcript pair. Seven examples obtained separately from a time-staggered screen were tracked as secondary loci. All primary configurations, including those with no qualifying long reads, appear below.
 
 \FloatBarrier
 \Needspace{7\baselineskip}
-\pdfbookmark[1]{End coverage and internal junctions across developmental transitions}{section4}
+\pdfbookmark[1]{End coverage and internal junctions across developmental transitions}{section3}
 \Needspace{4\baselineskip}\section*{End coverage and internal junctions across developmental transitions}
 For 128 ENCODE RNA libraries we paired transcript estimates with the exact common and extended last-exon coverage windows and both cassette anchors. Another annotated gene overlapped a trimmed window in six configurations (\emph{Fip1l\allowbreak{}1/Lnx\allowbreak{}1, G3bp2\allowbreak{}/Gm26\allowbreak{}582, Nprl3\allowbreak{}/Mpg, Arfip\allowbreak{}1/Gm3\allowbreak{}7240, Pdxdc\allowbreak{}1/Nta\allowbreak{}n1} and \emph{Kras/\allowbreak{}Etfrf\allowbreak{}1}). These loci were excluded from the bulk coverage test and retained for the splic\allowbreak{}e-cha\allowbreak{}in–re\allowbreak{}solve\allowbreak{}d analyses. Ten of the remaining 11 configurations provided at least four eligible adjacent-stage contrasts. \emph{Them7} did not reach this count (\hyperref[fig:bulk_changes]{Figure 1}).
 
@@ -94,7 +91,7 @@ At \emph{Sema6a}, the end ratio tracked the model-share change across 23 high-co
 \end{figure}
 \FloatBarrier
 \Needspace{7\baselineskip}
-\pdfbookmark[1]{Molecular phasing in developing visual cortex}{section5}
+\pdfbookmark[1]{Molecular phasing in developing visual cortex}{section4}
 \Needspace{4\baselineskip}\section*{Molecular phasing in developing visual cortex}
 Eight age–specimen visual-cortex libraries sampled P14, P21, P28 and P56, with two libraries per age. Across 72,76\allowbreak{}9,866 AllInfo records, we required both inclusion junctions or the exact bypass, the shared terminal-exon splice boundary, a mapped end within 50 nt of the specified terminus, and a concordant polya\allowbreak{}denyl\allowbreak{}ation\allowbreak{}-site annotation. Cell barcode and UMI assignments that disagreed within a configuration were discarded. Six of 17 configurations had qualifying molecules. Both routes were represented at the proximal end in all six. Distal-end measurements were unavailable under these filters (\hyperref[fig:cortical_molecules]{Figure 2}).
 
@@ -123,7 +120,7 @@ Widening the end tolerance to 100 nt retained the same six configurations and bo
 \end{figure}
 \FloatBarrier
 \Needspace{7\baselineskip}
-\pdfbookmark[1]{Independent long-read alignments resolve combinations in individual libraries}{section6}
+\pdfbookmark[1]{Independent long-read alignments resolve combinations in individual libraries}{section5}
 \Needspace{4\baselineskip}\section*{Independent long-read alignments resolve combinations in individual libraries}
 We examined 16,97\allowbreak{}2,022 alignment records in 12 source BAMs. Eight files cover male and female gastrocnemius at P4 and P10 in B6CAS\allowbreak{}TF1/J mice. Four cover two adult hippocampal experiments in B6NCrl mice. Each local BAM matched its ENCODE size and MD5. Fourteen of 17 primary configurations had an accepted read. At six loci both cassette routes occurred at both aligned ends in the pooled data. The final column shows how often all four occurred together within a file. Each count refers to a distinct primary read name within a configuration and file. Data from one read can inform two \emph{Adgrl2} cassettes (\hyperref[fig:g3bp2_phase]{Figure 3}).
 
@@ -167,7 +164,7 @@ The 5,102 accepted \emph{G3bp2} reads were distributed unevenly across the two t
 \end{figure}
 \FloatBarrier
 \Needspace{7\baselineskip}
-\pdfbookmark[1]{Sensitivity to the number of supporting reads}{section7}
+\pdfbookmark[1]{Sensitivity to the number of supporting reads}{section6}
 \Needspace{4\baselineskip}\section*{Sensitivity to the number of supporting reads}
 The initial phasing endpoint requires one accepted read in each of four cells. A stronger condition asks for repeated recovery of every cell within the same file. All six four-cell configurations still had at least three reads per cell when files were pooled. At that threshold only \emph{G3bp2} (11 files) and \emph{Fip1l1} (two files) had all four cells in an individual file. At five reads per cell, \emph{G3bp2} qualified in ten files and no other configuration qualified in a single file. At ten reads per cell it qualified in eight files, and at twenty reads per cell in two. At any count threshold, the 12 files and six ENCODE experiments remain the higher-level sampling units. This analysis distinguishes recovery of a structure from evidence that it is repeatedly sampled at a given depth (\hyperref[fig:support_threshold]{Figure 4}).
 
@@ -181,7 +178,7 @@ Across the 14 configurations with accepted reads, 44 different combinations of i
 \end{figure}
 \FloatBarrier
 \Needspace{7\baselineskip}
-\pdfbookmark[1]{Annotation dependence at G3bp2}{section8}
+\pdfbookmark[1]{Annotation dependence at G3bp2}{section7}
 \Needspace{4\baselineskip}\section*{Annotation dependence at G3bp2}
 Enumerating every GENCODE M21 model at the same gene tests a stricter explanation than inspecting only the two nominated models. Across the 14 configurations with informative ENCODE alignments, each had at least one route and end combination absent from the complete same-gene M21 catalogue at a 50-nt tolerance. Two configurations concern the same Adgrl2 gene. This result is conditional on the terminal splice boundary and end tolerance. It cannot determine whether a molecule reaching an annotated end had been cleaved at that nucleotide (\hyperref[fig:annotated_reads]{Figure 5}).
 
@@ -193,7 +190,7 @@ At G3bp2, two M21 skipping models had a distal end, and one including model had 
 \end{figure}
 \FloatBarrier
 \Needspace{7\baselineskip}
-\pdfbookmark[1]{Separating tissue composition from splice choice}{section9}
+\pdfbookmark[1]{Separating tissue composition from splice choice}{section8}
 \Needspace{4\baselineskip}\section*{Separating tissue composition from splice choice}
 The same cassette can show a pooled end difference even when proximal and distal RNAs within a tissue have similar inclusion. Hippocampal libraries supplied 3,499 of 3,866 proximal reads (90.5\%) and 875 of 1,236 distal reads (70.8\%). Inclusion was common in the hippocampal libraries and much rarer in gastrocnemius. Pooling therefore gave the distal sample a larger contribution from the tissue with lower inclusion. Pooling also weights libraries according to their coverage of each end (\hyperref[fig:measurement_figure]{Figure 6}).
 
@@ -207,7 +204,7 @@ Omitting each of the six experiments, including both files from that experiment,
 \end{figure}
 \FloatBarrier
 \Needspace{7\baselineskip}
-\pdfbookmark[1]{Cleavage-site evidence across the last exon}{section10}
+\pdfbookmark[1]{Cleavage-site evidence across the last exon}{section9}
 \Needspace{4\baselineskip}\section*{Cleavage-site evidence across the last exon}
 Restricting the first screen to two annotated ends can conceal other combinations. We independently read all 16,97\allowbreak{}2,022 ENCODE alignments again, retaining the continuous 3′ coordinate for every qualifying \emph{G3bp2} read with the same terminal splice boundary and either exact internal route. This recovered 5,763 distinct file–read observations. The two original 50-nt windows recovered exactly the original four counts. We compared the entire endpoint distribution with the GRCm38 bulk and single-cell PolyASite atlases. Cluster membership uses the final aligned genomic base and the strand-specific, zero-based half-open atlas interval. The public atlases measure 3′ ends across other specimens; the ENCODE reads supply the link to the internal junctions. \href{https://doi.org/10.1093/nar/gkz918}{Bulk 3′-end atlas} · \href{https://pmc.ncbi.nlm.nih.gov/articles/PMC11701536/}{Single-cell 3′-end atlas} (\hyperref[fig:end_regions]{Figure 7})
 
@@ -223,7 +220,7 @@ Across the broader catalogue, 27 of 34 configured end entries fell within 50 nt 
 \end{figure}
 \FloatBarrier
 \Needspace{7\baselineskip}
-\pdfbookmark[1]{Discussion}{section11}
+\pdfbookmark[1]{Discussion}{section10}
 \Needspace{4\baselineskip}\section*{Discussion}
 At least three phenomena can generate an apparent switch between models with nested ends. A terminal change can redistribute coverage across their shared and extended regions. A cassette change can redistribute the informative splice reads. Cell populations with different cassette and end usage can change in abundance. Here, \emph{Sema6a} illustrates unequal agreement across features, \emph{Uggt1} illustrates denominator sensitivity, and \emph{G3bp2} directly demonstrates the consequences of pooling libraries. At \emph{G3bp2} the interval-overlap filter removes bulk terminal coverage, yet splic\allowbreak{}e-cha\allowbreak{}in–re\allowbreak{}solve\allowbreak{}d alignments retain all four outcomes within every individual file. These are complementary tests of different claims.
 
@@ -233,7 +230,7 @@ The six configurations with both routes at both aligned ends constitute a lower 
 
 \FloatBarrier
 \Needspace{7\baselineskip}
-\pdfbookmark[1]{Methods and reproducibility}{section12}
+\pdfbookmark[1]{Methods and reproducibility}{section11}
 \Needspace{4\baselineskip}\section*{Methods and reproducibility}
 \textbf{Data and code availability.} Figure source data, analysis scripts and supplementary material are available at\newline{}
 \href{https://github.com/Kohze/developmental-terminal-exon-dtu}{https\allowbreak{}://gi\allowbreak{}thub.\allowbreak{}com/K\allowbreak{}ohze/\allowbreak{}devel\allowbreak{}opmen\allowbreak{}tal-t\allowbreak{}ermin\allowbreak{}al-ex\allowbreak{}on-dt\allowbreak{}u}.
@@ -245,7 +242,7 @@ BAM analysis accepted primary mapped records with mapping quality ≥30, excludi
 \FloatBarrier
 \clearpage
 \Needspace{7\baselineskip}
-\pdfbookmark[1]{Supplementary event and sample identifiers}{section13}
+\pdfbookmark[1]{Supplementary event and sample identifiers}{section12}
 \Needspace{4\baselineskip}\section*{Supplementary event and sample identifiers}
 The following tables use GENCODE M21 and GRCm38. The four boundaries are the lower-coordinate external anchor, cassette start, cassette end and upper-coordinate external anchor. The two \emph{Adgrl2} entries use different internal cassettes and the same terminal models.
 
@@ -336,7 +333,7 @@ Supplementary Figures S1–S17 show the bulk contrasts and individual long-read 
 
 \FloatBarrier
 \Needspace{7\baselineskip}
-\pdfbookmark[1]{References}{section14}
+\pdfbookmark[1]{References}{section13}
 \Needspace{4\baselineskip}\section*{References}
 \begin{enumerate}
 \item 

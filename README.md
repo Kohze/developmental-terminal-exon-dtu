@@ -24,7 +24,7 @@ From the repository root, with Python, NumPy and pandas installed, run the follo
 python -B output/manuscripts/Terminal_exon_DTU/code/reviewer_checks.py terminal
 ```
 
-To typeset the main paper from its editable LaTeX source and deposited vector figures, run the following commands in Command Prompt from the repository root. This edition uses LuaLaTeX with Cambria and Calibri.
+To typeset the main paper from its editable LaTeX source and deposited vector figures, run the following commands in Command Prompt from the repository root. This edition uses LuaLaTeX with Times New Roman or the TeX Gyre Termes fallback.
 
 ```cmd
 cd /d "output/manuscripts/Terminal_exon_DTU"
