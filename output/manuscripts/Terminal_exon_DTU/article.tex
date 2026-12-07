@@ -93,7 +93,7 @@ At \emph{Sema6a}, the end ratio tracked the model-share change across 23 high-co
 \Needspace{7\baselineskip}
 \pdfbookmark[1]{Molecular phasing in developing visual cortex}{section4}
 \Needspace{4\baselineskip}\section*{Molecular phasing in developing visual cortex}
-Eight age–specimen visual-cortex libraries sampled P14, P21, P28 and P56, with two libraries per age. Across 72,76\allowbreak{}9,866 AllInfo records, we required both inclusion junctions or the exact bypass, the shared terminal-exon splice boundary, a mapped end within 50 nt of the specified terminus, and a concordant polya\allowbreak{}denyl\allowbreak{}ation\allowbreak{}-site annotation. Cell barcode and UMI assignments that disagreed within a configuration were discarded. Six of 17 configurations had qualifying molecules. Both routes were represented at the proximal end in all six. Distal-end measurements were unavailable under these filters (\hyperref[fig:cortical_molecules]{Figure 2}).
+Eight age–specimen visual-cortex libraries sampled P14, P21, P28 and P56, with two libraries per age. Across 72,76\allowbreak{}9,866 AllInfo records, we required both inclusion junctions or the exact bypass, the shared terminal-exon splice boundary, a mapped end within 50 nt of the specified terminus, and a concordant polya\allowbreak{}denyl\allowbreak{}ation\allowbreak{}-site annotation. Cell barcode and UMI assignments that disagreed within a configuration were discarded. Six of 17 configurations had qualifying molecules. Both routes were represented at the proximal end in all six. At the proximal end of \emph{G3bp2}, the inclusion estimates used 146 to 2,255 qualifying molecules per library. Distal-end measurements were unavailable under these filters (\hyperref[fig:cortical_molecules]{Figure 2}).
 
 \begingroup\footnotesize\setlength{\tabcolsep}{2pt}
 \begin{longtable}{>{\RaggedRight\arraybackslash}p{\dimexpr 0.10953\linewidth-4pt\relax}>{\RaggedRight\arraybackslash}p{\dimexpr 0.23436\linewidth-4pt\relax}>{\RaggedRight\arraybackslash}p{\dimexpr 0.22363\linewidth-4pt\relax}>{\RaggedRight\arraybackslash}p{\dimexpr 0.43249\linewidth-4pt\relax}}
@@ -116,7 +116,7 @@ Widening the end tolerance to 100 nt retained the same six configurations and bo
 
 \begin{figure}[!htbp]\centering
 \includegraphics[width=\linewidth,height=0.57\textheight,keepaspectratio]{cortical_molecules.pdf}
-\caption{Cortical molecules that pass the common-exon, exact-junction, assigned polya\allowbreak{}denyl\allowbreak{}ation\allowbreak{}-site and barcode/UMI filters. The left panel shows pooled counts on a logarithmic axis. Each bar on the right represents one age–specimen library.}\label{fig:cortical_molecules}
+\caption{Cortical molecules passing the common-exon, exact-junction, assigned polya\allowbreak{}denyl\allowbreak{}ation\allowbreak{}-site and barcode/UMI filters. a, pooled proximal molecule counts on a logarithmic axis. b, inclusion among qualifying proximal G3bp2 molecules in each age–specimen library. Labels give each library’s total inclusion plus bypass molecules. Two specimens were measured per age.}\label{fig:cortical_molecules}
 \end{figure}
 \FloatBarrier
 \Needspace{7\baselineskip}
@@ -174,7 +174,7 @@ Across the 14 configurations with accepted reads, 44 different combinations of i
 
 \begin{figure}[!htbp]\centering
 \includegraphics[width=\linewidth,height=0.57\textheight,keepaspectratio]{support_threshold.pdf}
-\caption{a, configurations meeting each threshold after pooling reads or within individual files. b, files where the observed end and splice totals could accommodate at least five reads in each combination, and files meeting that threshold. Only three of the 17 configurations had sufficient marginal counts in any file. Across 204 confi\allowbreak{}gurat\allowbreak{}ion–f\allowbreak{}ile pairs, 16 were feasible and ten met the threshold.}\label{fig:support_threshold}
+\caption{a, configurations with all four combinations after pooling or within files at each tested threshold. b, each symbol is one configuration in one ENCODE file. At five reads per combination, 188 of 204 pairs had insufficient marginal depth, six had adequate margins but fell below the cutoff, and ten met it. All ten were G3bp2. Adequate margins mean that the observed totals at each end and on each splice route could accommodate the cutoff.}\label{fig:support_threshold}
 \end{figure}
 \FloatBarrier
 \Needspace{7\baselineskip}

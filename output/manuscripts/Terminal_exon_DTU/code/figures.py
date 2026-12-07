@@ -229,8 +229,15 @@ def terminal():
         a.scatter(g[k],pos+(-.13 if i==0 else .13),marker=['o','^'][i],s=22,color=[NAVY,RED][i],label=k)
     a.set_xscale('log');a.set(yticks=pos,yticklabels=g.index,xlabel='Proximal molecules (log scale)',title='A   Visual cortex, 50 nt');a.legend(frameon=False,fontsize=8)
     cc=cx[cx.configuration.lt(17)&cx.radius.eq(50)&cx.PAS_required.eq(1)&cx.gene.eq('G3bp2')].pivot_table(index=['age','specimen'],columns='route',values='molecules',aggfunc='sum').reset_index()
-    b.bar(np.arange(len(cc)),100*cc.include/(cc.include+cc.skip),color=NAVY);b.set(xticks=np.arange(len(cc)),xticklabels=[f'{r.age}\n{r.specimen}' for r in cc.itertuples()],ylabel='Inclusion among proximal UMIs (%)',ylim=(0,100),title='B   G3bp2 by age and specimen')
-    save(fig,'cortical_molecules','Molecular phasing in developing visual cortex','Cortical molecules that pass the common-exon, exact-junction, assigned polyadenylation-site and barcode/UMI filters. The left panel shows pooled counts on a logarithmic axis. Each bar on the right represents one age–specimen library.')
+    depth=cc.include+cc.skip
+    percent=100*cc.include/depth
+    for pos,(frac,total) in enumerate(zip(percent,depth)):
+        b.plot(pos,frac,'o',color=NAVY,ms=4)
+        b.annotate(f'{int(total):,}',(pos,frac),xytext=(0,5),textcoords='offset points',ha='center',fontsize=6)
+    for stop in np.flatnonzero(cc.age.values[1:]!=cc.age.values[:-1])+.5:
+        b.axvline(stop,color='#d6dfe3',lw=.6,zorder=0)
+    b.set(xticks=np.arange(len(cc)),xticklabels=[f'{r.age}\n{r.specimen}' for r in cc.itertuples()],xlim=(-.55,len(cc)-.45),ylabel='Inclusion among proximal UMIs (%)',ylim=(0,101),title='B   G3bp2 by age and specimen')
+    save(fig,'cortical_molecules','Molecular phasing in developing visual cortex','Cortical molecules passing the common-exon, exact-junction, assigned polyadenylation-site and barcode/UMI filters. a, pooled proximal molecule counts on a logarithmic axis. b, inclusion among qualifying proximal G3bp2 molecules in each age–specimen library. Labels give each library’s total inclusion plus bypass molecules. Two specimens were measured per age.')
     filtered=bt[bt['filter'].eq('all')&bt.configuration.lt(17)]
     matrix=np.zeros((17,4));routes=[('short','include'),('short','skip'),('long','include'),('long','skip')]
     for (k,t,r),count in filtered.groupby(['configuration','terminal','route']).reads.sum().items():matrix[k,routes.index((t,r))]=count
@@ -242,18 +249,33 @@ def terminal():
             ax.text(j,k,str(int(matrix[k,j]))+(' *' if annotated else ''),ha='center',va='center',fontsize=8,color='white' if matrix[k,j]>=200 else '#152833')
     ax.set_title('Read counts at both termini across the primary catalogue');fig.colorbar(im,ax=ax,label='log10(reads + 1)',shrink=.6)
     save(fig,'annotated_reads','Annotation dependence at G3bp2','Exact splice-route and aligned-end combinations in the 12 ENCODE alignments. Asterisk, a matching route and terminal boundary in any same-gene GENCODE M21 model at 50 nt tolerance. Zeros pool all eligible libraries and indicate no accepted read.')
-    st=read('phased_support_summary.tsv');fig,(a,b)=canvas(2,9,3.55)
+    st=read('phased_support_summary.tsv')
+    fig,(a,b)=plt.subplots(1,2,figsize=(8,5.2),layout='constrained',gridspec_kw={'width_ratios':[.84,1.3]})
     for k,color,title in [('pooled_four',NAVY,'Pooled files'),('one_file_four',RED,'In ≥1 file'),('two_files_four',GREEN,'In ≥2 files')]:
-        a.plot(range(len(st)),st[k],'o-',color=color,label=title,ms=4)
-    a.set(xticks=range(len(st)),xticklabels=st.min_reads,ylabel='Configurations with all four cells',xlabel='Minimum reads in every cell',title='A   Configurations');a.legend(fontsize=7,frameon=False)
-    margins=read('phasing_margin_sensitivity.tsv').query('threshold==5').groupby('gene')[['feasible','observed']].sum()
-    display=margins[margins.feasible>0].sort_values('feasible',ascending=False)
-    y=np.arange(len(display))
-    b.barh(y,display.feasible,color='#cddae0',label='Possible from margins')
-    b.barh(y,display.observed,color=NAVY,height=.40,label='Observed')
-    b.set(yticks=y,yticklabels=display.index,xticks=[0,3,6,9,12],xlim=(0,12.4),ylim=(2.65,-.65),xlabel='Number of alignment files',title='B   Five reads in each combination')
-    b.legend(fontsize=7,frameon=False,loc='lower right')
-    save(fig,'support_threshold','Sensitivity to the number of supporting reads','a, configurations meeting each threshold after pooling reads or within individual files. b, files where the observed end and splice totals could accommodate at least five reads in each combination, and files meeting that threshold. Only three of the 17 configurations had sufficient marginal counts in any file. Across 204 configuration–file pairs, 16 were feasible and ten met the threshold.')
+        a.plot(st.min_reads,st[k],'o-',color=color,label=title,ms=3)
+    a.set(xscale='log',xticks=st.min_reads,xticklabels=st.min_reads,ylim=(-.2,6.6),ylabel='Configurations with all four combinations',xlabel='Minimum reads per combination (log scale)',title='A   Support at increasing depth')
+    a.legend(fontsize=6,frameon=False,loc='center right')
+    margins=read('phasing_margin_sensitivity.tsv').query('threshold==5')
+    files=read('G3bp2_by_file.tsv').sort_values(['tissue','experiment','file']).reset_index(drop=True)
+    order=margins.groupby('configuration')[['observed','feasible']].sum().sort_values(['observed','feasible'],ascending=False,kind='stable').index
+    grid=pd.MultiIndex.from_product([order,files.file],names=['configuration','file'])
+    cells=margins.set_index(['configuration','file']).loc[grid]
+    assert len(cells)==204 and cells.index.is_unique and (cells.observed<=cells.feasible).all()
+    yy,xx=np.indices((len(order),len(files)))
+    categories=[(~cells.feasible,'s','#c1cccf','Insufficient depth'),(cells.feasible & ~cells.observed,'o',RED,'Feasible, below cutoff'),(cells.observed,'D',NAVY,'Met cutoff')]
+    for selected,shape,color,label in categories:
+        mask=selected.to_numpy()
+        b.scatter(xx.ravel()[mask],yy.ravel()[mask],marker=shape,color=color,s=15,linewidths=0,label=f'{label} ({mask.sum()})')
+    hip=files.tissue.eq('hippocampus').sum()
+    b.axvline(hip-.5,color='#84969b',lw=.6)
+    for group,entries in files.groupby('tissue',sort=False):
+        b.text(entries.index.to_numpy().mean(),-1.05,'Hippocampus' if group=='hippocampus' else 'Gastrocnemius',ha='center',size=6)
+    b.set(yticks=range(len(order)),yticklabels=[names[k] for k in order],xticks=range(len(files)),xticklabels=files.file.str.removeprefix('ENCFF'),ylim=(len(order)-.5,-1.7),xlim=(-.5,len(files)-.5),title='B   Five reads per combination',xlabel='ENCODE file (ENCFF prefix omitted)')
+    b.tick_params(length=0,axis='both',labelsize=6)
+    b.tick_params(axis='x',labelrotation=50)
+    b.spines[['left','bottom']].set_visible(False)
+    b.legend(fontsize=6,loc='upper center',bbox_to_anchor=(.5,-.17),ncol=2,frameon=False,columnspacing=.8,handletextpad=.3)
+    save(fig,'support_threshold','Sensitivity to the number of supporting reads','a, configurations with all four combinations after pooling or within files at each tested threshold. b, each symbol is one configuration in one ENCODE file. At five reads per combination, 188 of 204 pairs had insufficient marginal depth, six had adequate margins but fell below the cutoff, and ten met it. All ten were G3bp2. Adequate margins mean that the observed totals at each end and on each splice route could accommodate the cutoff.')
     g=filtered[filtered.gene=='G3bp2'].pivot_table(index=['file','experiment'],columns=['terminal','route'],values='reads',aggfunc='sum')
     fig,(a,b)=canvas(2,9,3.9);colors=[]
     for i,((fid,exp),row) in enumerate(g.iterrows()):

@@ -52,7 +52,7 @@ At *Sema6a*, the end ratio tracked the model-share change across 23 high-coverag
 
 ## Molecular phasing in developing visual cortex
 
-Eight age–specimen visual-cortex libraries sampled P14, P21, P28 and P56, with two libraries per age. Across 72,769,866 AllInfo records, we required both inclusion junctions or the exact bypass, the shared terminal-exon splice boundary, a mapped end within 50 nt of the specified terminus, and a concordant polyadenylation-site annotation. Cell barcode and UMI assignments that disagreed within a configuration were discarded. Six of 17 configurations had qualifying molecules. Both routes were represented at the proximal end in all six. Distal-end measurements were unavailable under these filters ([Figure 2](cortical_molecules.pdf)).
+Eight age–specimen visual-cortex libraries sampled P14, P21, P28 and P56, with two libraries per age. Across 72,769,866 AllInfo records, we required both inclusion junctions or the exact bypass, the shared terminal-exon splice boundary, a mapped end within 50 nt of the specified terminus, and a concordant polyadenylation-site annotation. Cell barcode and UMI assignments that disagreed within a configuration were discarded. Six of 17 configurations had qualifying molecules. Both routes were represented at the proximal end in all six. At the proximal end of *G3bp2*, the inclusion estimates used 146 to 2,255 qualifying molecules per library. Distal-end measurements were unavailable under these filters ([Figure 2](cortical_molecules.pdf)).
 
 | Gene | Proximal inclusion | Proximal skipping | Libraries with a route opposite to the two-model prediction |
 |---|---|---|---|

@@ -6,7 +6,7 @@ A structural analysis of a defined developmental transcript-switch catalogue wit
 
 ## Data and provenance
 
-configurations.tsv defines the 17 primary configurations. adjacent_stage_changes.tsv records bulk comparisons. visual_cortex_molecules.tsv and encode_phased_reads.tsv preserve evidence by library. G3bp2_stratified_sensitivity.tsv contains the experiment-omission results. The machine-readable source tables are in [source_data](source_data). The manuscript bibliography is also deposited in [publications.tsv](source_data/publications.tsv). [Figure captions](figures.tsv) give the measurement unit for each panel. The vector PDF and SVG files use the figure names in that index.
+configurations.tsv defines the 17 primary configurations. adjacent_stage_changes.tsv records bulk comparisons. visual_cortex_molecules.tsv and encode_phased_reads.tsv preserve evidence by library. G3bp2_stratified_sensitivity.tsv contains the experiment-omission results. Figure 2 uses [qualifying cortical molecules](source_data/visual_cortex_molecules.tsv). Figure 4 pairs [threshold totals](source_data/phased_support_summary.tsv) with the [17-by-12 file-level depth assessment](source_data/phasing_margin_sensitivity.tsv). The machine-readable source tables are in [source_data](source_data). The manuscript bibliography is also deposited in [publications.tsv](source_data/publications.tsv). [Figure captions](figures.tsv) give the measurement unit for each panel. The vector PDF and SVG files use the figure names in that index.
 
 ## Reproduction within the project
 
