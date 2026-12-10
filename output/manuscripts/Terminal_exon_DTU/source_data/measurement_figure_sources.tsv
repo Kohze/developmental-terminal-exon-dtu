@@ -7,3 +7,19 @@ end_regions	a	5,763 reads with exact internal splicing and a shared terminal bou
 end_regions	b	End window, 5 to 250 nt	g3bp2_endpoint_windows.tsv;g3bp2_end_context.tsv	183 mm	PDF and SVG
 end_regions	c	Read counts per file and bulk-atlas interval	g3bp2_polyasite_by_file.tsv;G3bp2_by_file.tsv	183 mm	PDF and SVG
 end_regions	d	Reads per exact genomic end	g3bp2_alignment_ends.tsv.gz;g3bp2_end_context.tsv	183 mm	PDF and SVG
+structural_evidence	a	Configuration and supporting files	phased_support_by_configuration.tsv	180.8 mm	PDF and SVG
+structural_evidence	b	Read-level odds ratio by grouping	G3bp2_stratified_sensitivity.tsv	180.8 mm	PDF and SVG
+structural_evidence	c	Hippocampal reads resolving both cassettes	two_exon_encode_counts.tsv;two_exon_coding_by_end.tsv	180.8 mm	PDF and SVG
+end_landscape	a	Aligned end of each passing read	g3bp2_alignment_ends.tsv.gz;g3bp2_polyasite_clusters.tsv	180.8 mm	PDF and SVG
+end_landscape	b	Reads by interval definition and files with both routes	g3bp2_polyasite_clusters.tsv	180.8 mm	PDF and SVG
+end_landscape	c	Middle versus proximal inclusion odds, pooled and file-stratified	terminal_region_audit.tsv	180.8 mm	PDF and SVG
+coding_transfer	a	Predicted amino-acid position	g3bp2_domains.tsv	180.8 mm	PDF and SVG
+coding_transfer	b	Exact coding matches on individual mouse records	fetal_acceptor_validation.tsv;three_choice_encode_reads.tsv.gz	180.8 mm	PDF and SVG
+coding_transfer	c	Full-length assignments per human cortical library	human_cortex_transcript_counts.tsv.gz	180.8 mm	PDF and SVG
+individual_recurrence	a	Individual mouse	mouse_consensus_specimens.tsv;independent_mouse_counts.tsv;mouse_consensus_end_counts.tsv;mouse_consensus_end_intervals.tsv	182.9 mm	PDF and SVG
+individual_recurrence	b	Unique donor within anatomical region	gtex_donor_region_summary.tsv;gtex_selected_donor_regions.tsv.gz	182.9 mm	PDF and SVG
+two_exon_coding	a	Cortical library-barcode-UMI tag	phased_tags.tsv.gz	183.3 mm	PDF and SVG
+two_exon_coding	b	Hippocampal RNA read resolving both cassettes	two_exon_encode_reads.tsv.gz	183.3 mm	PDF and SVG
+two_exon_coding	c	Aligned end of an exact coding-sequence match	two_exon_encode_reads.tsv.gz;two_exon_coding_by_end.tsv	183.3 mm	PDF and SVG
+cortical_capture	a	Within-library cell class	cortex_class_recovery.tsv	182.4 mm	PDF and SVG
+cortical_capture	b	Pair of cortical specimens	cortex_capture_decomposition.tsv	182.4 mm	PDF and SVG

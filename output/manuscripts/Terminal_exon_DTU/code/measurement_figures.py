@@ -170,8 +170,8 @@ def timing(read):
     d.set(yticks=range(4),yticklabels=['RNA reweighting','Local predictor','Combined','Distant model'],ylim=(3.65,-.65),xlabel='Change in mean absolute error (pp)');zero(d)
     return fig
 
-END_SECTION='Cleavage-site evidence across the last exon'
-END_CAPTION='G3bp2 aligned ends and independent 3′-end catalogues. a, histogram of all 5,763 qualifying molecules in 10-nt bins, in transcript orientation, with three PolyASite v2 cluster representatives. b, reads retained as a fraction of those within 250 nt of the original M21 boundary. Circles center on the annotation and triangles on the data-derived mode; centering on the mode is descriptive. c, inclusion/bypass counts per file within the three bulk-atlas BED intervals, sorted by tissue and experiment. Shading follows the logarithm of the total per cell. d, exact-base endpoint distributions around each M21 end, with sequence and atlas evidence. Coordinates are GRCm38. Aligned ends can be affected by library preparation and alignment.'
+END_SECTION='Splice routes across the screened terminal region'
+END_CAPTION='G3bp2 aligned ends and independent 3′-end catalogues. a, histogram of all 5,763 qualifying molecules in 10-nt bins, in transcript orientation, with three PolyASite v2 cluster representatives. b, reads retained as a fraction of those within 250 nt of the original M21 boundary. Circles center on the annotation and triangles on the data-derived mode; centering on the mode is descriptive. c, inclusion/bypass counts per file within the three bulk intervals with both routes in at least 11 files, sorted by tissue and experiment. Shading follows the logarithm of the total per cell. d, exact-base endpoint distributions around each M21 end, with sequence and atlas evidence. Coordinates are GRCm38. Aligned ends can be affected by library preparation and alignment.'
 def endpoint(read):
     fig,(a,b,c,d)=canvas();fig.set_size_inches(183/25.4,147/25.4)
     panel(a,'a','Continuous ends across the last exon')
@@ -234,6 +234,7 @@ def make(key):
             for ext in ['pdf','svg']:second.savefig(folder/('end_regions.'+ext))
             plt.close(second)
             d.loc[len(d)]=['end_regions',END_SECTION,END_CAPTION]
-        d.to_csv(index,sep='\t',index=False)
+        if key != 'terminal' or not (folder/'expanded_figures.tsv').exists():
+            d.to_csv(index,sep='\t',index=False)
 if __name__=='__main__':
     for key in sys.argv[1:] or NAMES:make(key)

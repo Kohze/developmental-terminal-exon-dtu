@@ -1,0 +1,7 @@
+sample	metric	bytes	sha256	url
+GSM9380799	edits	1965122	c6ef564aaa17923b1c6b00dda55d8a48e88750129a0806d4ef371f433d990b6a	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9380nnn/GSM9380799/suppl/GSM9380799_longread_number_edits_matrix_mouse1_transcript_id.tsv.gz
+GSM9380799	reads	6868031	857577b6c6edf9ed515a0d5534dfcb8fba9de77b3d787e283396e20ea3b19d8a	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9380nnn/GSM9380799/suppl/GSM9380799_longread_read_count_matrix_mouse1_transcript_id.tsv.gz
+GSM9380800	edits	1767695	b753e57071adf3c53e195e7d530442446052e443a1a63d2a7645c645e6b615aa	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9380nnn/GSM9380800/suppl/GSM9380800_longread_number_edits_matrix_mouse2_transcript_id.tsv.gz
+GSM9380800	reads	6407136	c51b92288966858e991c7816b80ec83a26ef1652de072f293f377fe6fafe5be8	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9380nnn/GSM9380800/suppl/GSM9380800_longread_read_count_matrix_mouse2_transcript_id.tsv.gz
+GSM9380801	edits	1665948	810e2bacf0d691cfad2503f3660b3981e1e96b0d79e82334cc9af7626fa6b77c	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9380nnn/GSM9380801/suppl/GSM9380801_longread_number_edits_matrix_mouse3_transcript_id.tsv.gz
+GSM9380801	reads	6100952	51eb456578a696c6c48bc6f93c962ecd9e48d40da0cc5955944744405cfa94e7	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9380nnn/GSM9380801/suppl/GSM9380801_longread_read_count_matrix_mouse3_transcript_id.tsv.gz

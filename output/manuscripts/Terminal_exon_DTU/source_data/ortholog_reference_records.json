@@ -1,0 +1,348 @@
+{
+  "assembly": "GRCh38",
+  "ensembl_gene": "ENSG00000138757",
+  "models": {
+    "ENST00000359707": {
+      "version": 9,
+      "strand": -1,
+      "length": 482,
+      "exons": [
+        [
+          75673207,
+          75673411
+        ],
+        [
+          75661930,
+          75662049
+        ],
+        [
+          75658842,
+          75658924
+        ],
+        [
+          75657556,
+          75657730
+        ],
+        [
+          75656923,
+          75657014
+        ],
+        [
+          75655767,
+          75655870
+        ],
+        [
+          75655065,
+          75655246
+        ],
+        [
+          75653982,
+          75654081
+        ],
+        [
+          75648638,
+          75648741
+        ],
+        [
+          75647028,
+          75647157
+        ],
+        [
+          75646337,
+          75646456
+        ],
+        [
+          75642785,
+          75645702
+        ]
+      ],
+      "seq": "MVMEKPSPLLVGREFVRQYYTLLNKAPEYLHRFYGRNSSYVHGGVDASGKPQEAVYGQNDIHHKVLSLNFSECHTKIRHVDAHATLSDGVVVQVMGLLSNSGQPERKFMQTFVLAPEGSVPNKFYVHNDMFRYEDEVFGDSEPELDEESEDEVEEEQEERQPSPEPVQENANSGYYEAHPVTNGIEEPLEESSHEPEPEPESETKTEELKPQVEEKNLEELEEKSTTPPPAEPVSLPQEPPKAFSWASVTSKNLPPSGTVSSSGIPPHVKAPVSQPRVEAKPEVQSQPPRVREQRPRERPGFPPRGPRPGRGDMEQNDSDNRRIIRYPDSHQLFVGNLPHDIDENELKEFFMSFGNVVELRINTKGVGGKLPNFGFVVFDDSEPVQRILIAKPIMFRGEVRLNVEEKKTRAARERETRGGGDDRRDIRRNDRGPGGPRGIVGGGMMRDRDGRGPPPRGGMAQKLGSGRGTGQMEGRFTGQRR"
+    },
+    "ENST00000677060": {
+      "version": 2,
+      "strand": -1,
+      "length": 381,
+      "exons": [
+        [
+          75673018,
+          75673205
+        ],
+        [
+          75661930,
+          75662049
+        ],
+        [
+          75658842,
+          75658924
+        ],
+        [
+          75657556,
+          75657730
+        ],
+        [
+          75656923,
+          75657014
+        ],
+        [
+          75655767,
+          75655870
+        ],
+        [
+          75655065,
+          75655246
+        ],
+        [
+          75653982,
+          75654081
+        ],
+        [
+          75648638,
+          75648741
+        ],
+        [
+          75647028,
+          75647157
+        ],
+        [
+          75641848,
+          75645702
+        ]
+      ],
+      "seq": "MVMEKPSPLLVGREFVRQYYTLLNKAPEYLHRFYGRNSSYVHGGVDASGKPQEAVYGQNDIHHKVLSLNFSECHTKIRHVDAHATLSDGVVVQVMGLLSNSGQPERKFMQTFVLAPEGSVPNKFYVHNDMFRYEDEVFGDSEPELDEESEDEVEEEQEERQPSPEPVQENANSGYYEAHPVTNGIEEPLEESSHEPEPEPESETKTEELKPQVEEKNLEELEEKSTTPPPAEPVSLPQEPPKAFSWASVTSKNLPPSGTVSSSGIPPHVKAPVSQPRVEAKPEVQSQPPRVREQRPRERPGFPPRGPRPGRGDMEQNDSDNRRIIRYPDSHQLFVGNLPHDIDENELKEFFMTDYVSRGSTFKCGREKNKSCKRARNQRWW"
+    },
+    "ENST00000677952": {
+      "version": 2,
+      "strand": -1,
+      "length": 381,
+      "exons": [
+        [
+          75724275,
+          75724589
+        ],
+        [
+          75661930,
+          75662049
+        ],
+        [
+          75658842,
+          75658924
+        ],
+        [
+          75657556,
+          75657730
+        ],
+        [
+          75656923,
+          75657014
+        ],
+        [
+          75655767,
+          75655870
+        ],
+        [
+          75655065,
+          75655246
+        ],
+        [
+          75653982,
+          75654081
+        ],
+        [
+          75648638,
+          75648741
+        ],
+        [
+          75647028,
+          75647157
+        ],
+        [
+          75641848,
+          75645702
+        ]
+      ],
+      "seq": "MVMEKPSPLLVGREFVRQYYTLLNKAPEYLHRFYGRNSSYVHGGVDASGKPQEAVYGQNDIHHKVLSLNFSECHTKIRHVDAHATLSDGVVVQVMGLLSNSGQPERKFMQTFVLAPEGSVPNKFYVHNDMFRYEDEVFGDSEPELDEESEDEVEEEQEERQPSPEPVQENANSGYYEAHPVTNGIEEPLEESSHEPEPEPESETKTEELKPQVEEKNLEELEEKSTTPPPAEPVSLPQEPPKAFSWASVTSKNLPPSGTVSSSGIPPHVKAPVSQPRVEAKPEVQSQPPRVREQRPRERPGFPPRGPRPGRGDMEQNDSDNRRIIRYPDSHQLFVGNLPHDIDENELKEFFMTDYVSRGSTFKCGREKNKSCKRARNQRWW"
+    },
+    "ENST00000357854": {
+      "version": 8,
+      "strand": -1,
+      "length": 449,
+      "exons": [
+        [
+          75673207,
+          75673466
+        ],
+        [
+          75661930,
+          75662049
+        ],
+        [
+          75658842,
+          75658924
+        ],
+        [
+          75657556,
+          75657730
+        ],
+        [
+          75656923,
+          75657014
+        ],
+        [
+          75655767,
+          75655870
+        ],
+        [
+          75655065,
+          75655246
+        ],
+        [
+          75648638,
+          75648741
+        ],
+        [
+          75647028,
+          75647157
+        ],
+        [
+          75646337,
+          75646456
+        ],
+        [
+          75641848,
+          75645702
+        ]
+      ],
+      "seq": "MVMEKPSPLLVGREFVRQYYTLLNKAPEYLHRFYGRNSSYVHGGVDASGKPQEAVYGQNDIHHKVLSLNFSECHTKIRHVDAHATLSDGVVVQVMGLLSNSGQPERKFMQTFVLAPEGSVPNKFYVHNDMFRYEDEVFGDSEPELDEESEDEVEEEQEERQPSPEPVQENANSGYYEAHPVTNGIEEPLEESSHEPEPEPESETKTEELKPQVEEKNLEELEEKSTTPPPAEPVSLPQEPPKPRVEAKPEVQSQPPRVREQRPRERPGFPPRGPRPGRGDMEQNDSDNRRIIRYPDSHQLFVGNLPHDIDENELKEFFMSFGNVVELRINTKGVGGKLPNFGFVVFDDSEPVQRILIAKPIMFRGEVRLNVEEKKTRAARERETRGGGDDRRDIRRNDRGPGGPRGIVGGGMMRDRDGRGPPPRGGMAQKLGSGRGTGQMEGRFTGQRR"
+    },
+    "ENST00001036163": {
+      "version": 1,
+      "strand": -1,
+      "length": 348,
+      "exons": [
+        [
+          75673207,
+          75673466
+        ],
+        [
+          75661930,
+          75662049
+        ],
+        [
+          75658842,
+          75658924
+        ],
+        [
+          75657556,
+          75657730
+        ],
+        [
+          75656923,
+          75657014
+        ],
+        [
+          75655767,
+          75655870
+        ],
+        [
+          75655065,
+          75655246
+        ],
+        [
+          75648638,
+          75648741
+        ],
+        [
+          75647028,
+          75647157
+        ],
+        [
+          75641848,
+          75645702
+        ]
+      ],
+      "seq": "MVMEKPSPLLVGREFVRQYYTLLNKAPEYLHRFYGRNSSYVHGGVDASGKPQEAVYGQNDIHHKVLSLNFSECHTKIRHVDAHATLSDGVVVQVMGLLSNSGQPERKFMQTFVLAPEGSVPNKFYVHNDMFRYEDEVFGDSEPELDEESEDEVEEEQEERQPSPEPVQENANSGYYEAHPVTNGIEEPLEESSHEPEPEPESETKTEELKPQVEEKNLEELEEKSTTPPPAEPVSLPQEPPKPRVEAKPEVQSQPPRVREQRPRERPGFPPRGPRPGRGDMEQNDSDNRRIIRYPDSHQLFVGNLPHDIDENELKEFFMTDYVSRGSTFKCGREKNKSCKRARNQRWW"
+    }
+  },
+  "uniprot": {
+    "primaryAccession": "P97379",
+    "entryAudit": {
+      "firstPublicDate": "2001-07-11",
+      "lastAnnotationUpdateDate": "2026-11-04",
+      "lastSequenceUpdateDate": "2001-07-11",
+      "entryVersion": 195,
+      "sequenceVersion": 2
+    },
+    "sequence": {
+      "value": "MVMEKPSPLLVGREFVRQYYTLLNKAPEYLHRFYGRNSSYVHGGVDASGKPQEAVYGQNDIHHKVLSLNFSECHTKIRHVDAHATLSDGVVVQVMGLLSNSGQPERKFMQTFVLAPEGSVPNKFYVHNDMFRYEDEVFGDSEPELDEESEDEVEEEQEDRQPSPEPVQENANSAYYDAHPVTNGIEEPLEESSHEPEPEPESETKTEELKPQVEEKHLEELEEKSATPPPAEPASLPQEPPKAFSWASVTSKNLPPSGTVSSSGIPPHVKAPVSQPRVDAKPEVQSQPPRVREQRPRERPGFPPRGPRPGRGDMEQNDSDNRRIIRYPDSHQLFVGNLPHDIDENELKEFFMSFGNVVELRINTKGVGGKLPNFGFVVFDDSEPVQRILIAKPIMFRGEVRLNVEEKKTRAARERETRGGGDDRRDIRRNDRGPGGPRGIVGGGMMRDRDGRGPPPRGGMTQKLGSGRGTGQMEGRFTGQRR",
+      "length": 482,
+      "molWeight": 54088,
+      "crc64": "FB8BC2086123A5CE",
+      "md5": "4890361E35D2A6B6B83058253B72DE5E"
+    },
+    "features": [
+      {
+        "type": "Domain",
+        "location": {
+          "start": {
+            "value": 11,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 133,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "NTF2",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000255",
+            "source": "PROSITE-ProRule",
+            "id": "PRU00137"
+          }
+        ]
+      },
+      {
+        "type": "Domain",
+        "location": {
+          "start": {
+            "value": 331,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 409,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "RRM",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000255",
+            "source": "PROSITE-ProRule",
+            "id": "PRU00176"
+          }
+        ]
+      },
+      {
+        "type": "Region",
+        "location": {
+          "start": {
+            "value": 404,
+            "modifier": "EXACT"
+          },
+          "end": {
+            "value": 476,
+            "modifier": "EXACT"
+          }
+        },
+        "description": "RG-rich region",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000250",
+            "source": "UniProtKB",
+            "id": "Q13283"
+          }
+        ]
+      }
+    ]
+  }
+}

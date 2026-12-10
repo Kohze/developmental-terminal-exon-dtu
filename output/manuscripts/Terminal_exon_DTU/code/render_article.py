@@ -37,8 +37,12 @@ def escape(s):
 def inline(node):
     if isinstance(node,NavigableString):return escape(str(node))
     t=''.join(inline(v) for v in node.children)
+    if node.name=='span' and re.fullmatch(r'ref-\d+',node.get('id','')):
+        return r'\hypertarget{'+node['id']+'}{}'+t
     if node.name=='a':
         target=node.get('href','')
+        if re.fullmatch(r'#ref-\d+',target):
+            return r'\hyperlink{'+target[1:]+'}{'+t+'}'
         if re.fullmatch(r'[a-z0-9_]+\.pdf',target) and re.fullmatch(r'Figure \d+',t):
             return r'\hyperref[fig:'+target[:-4]+']{'+t+'}'
         url=node.get('href','').replace('%',r'\%').replace('#',r'\#')
@@ -111,7 +115,10 @@ def render(folder,source,stem,figures,header=HEADER):
         elif el.name=='table':out.append(table(el))
         elif el.name in ('ul','ol'):
             env='itemize' if el.name=='ul' else 'enumerate'
+            bibliography=section=='References' and el.name=='ol'
+            if bibliography:out.append(r'\begingroup\small\interlinepenalty=10000')
             out.extend([r'\begin{'+env+'}',*['\\item '+inline(li) for li in el.find_all('li',recursive=False)],r'\end{'+env+'}'])
+            if bibliography:out.append(r'\endgroup')
         else:out.append(inline(el)+'\n')
     emit();assert consumed=={r.file for r in figures},consumed
     out.append(r'\end{document}')
@@ -127,8 +134,12 @@ def render(folder,source,stem,figures,header=HEADER):
         if warnings:print(stem,folder.name,warnings[:6])
     print(folder.name,stem,flush=True)
 if __name__=='__main__':
-    for name in sys.argv[1:]:
+    editions_only = '--main-editions' in sys.argv[1:]
+    for name in (arg for arg in sys.argv[1:] if arg != '--main-editions'):
         folder=ROOT/name;figs=list(pd.read_table(folder/'figures.tsv').itertuples())
         render(folder,(folder/'manuscript.md').read_text(encoding='utf8'),'article',figs)
-        if (folder/'supplementary_tables.md').exists():
+        if editions_only:
+            expanded_figs = list(pd.read_table(folder/'expanded_figures.tsv').itertuples())
+            render(folder,(folder/'expanded.md').read_text(encoding='utf8'),'expanded',expanded_figs)
+        elif (folder/'supplementary_tables.md').exists():
             render(folder,(folder/'supplementary_tables.md').read_text(encoding='utf8'),'supplementary_tables',[])

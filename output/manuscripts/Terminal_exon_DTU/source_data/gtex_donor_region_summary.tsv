@@ -1,0 +1,57 @@
+region	min_local_depth	donors_total	donors_eligible	bypass_ge1	bypass_ge2	bypass_ge3	bypass_ge5	bypass_reads	exon99_bypass_ge2
+Brain - Amygdala	0	159	159	36	14	4	1	58.0	156.0
+Brain - Anterior cingulate cortex (BA24)	0	191	191	74	37	19	5	146.0	191.0
+Brain - Caudate (basal ganglia)	0	265	265	81	33	13	5	150.0	263.0
+Brain - Cerebellar Hemisphere	0	241	241	140	92	49	11	338.0	240.0
+Brain - Cerebellum	0	273	273	127	60	20	5	225.0	273.0
+Brain - Cortex	0	276	276	115	62	30	5	223.0	272.0
+Brain - Frontal Cortex (BA9)	0	218	218	114	77	51	17	322.0	214.0
+Brain - Hippocampus	0	204	204	40	15	4	1	63.0	201.0
+Brain - Hypothalamus	0	211	211	82	50	19	6	188.0	209.0
+Brain - Nucleus accumbens (basal ganglia)	0	254	254	107	56	21	7	215.0	244.0
+Brain - Putamen (basal ganglia)	0	217	217	44	16	4	2	75.0	216.0
+Brain - Spinal cord (cervical c-1)	0	165	165	36	12	7	1	63.0	163.0
+Brain - Substantia nigra	0	150	150	32	6	2	0	42.0	149.0
+Any eligible region	0	396	396	300	244	141	49		
+Brain - Amygdala	10	159	146	36	14	4	1	58.0	145.0
+Brain - Anterior cingulate cortex (BA24)	10	191	185	74	37	19	5	146.0	185.0
+Brain - Caudate (basal ganglia)	10	265	244	79	33	13	5	148.0	244.0
+Brain - Cerebellar Hemisphere	10	241	233	139	92	49	11	337.0	233.0
+Brain - Cerebellum	10	273	272	127	60	20	5	225.0	272.0
+Brain - Cortex	10	276	271	114	62	30	5	222.0	270.0
+Brain - Frontal Cortex (BA9)	10	218	211	114	77	51	17	322.0	209.0
+Brain - Hippocampus	10	204	177	40	15	4	1	63.0	176.0
+Brain - Hypothalamus	10	211	198	82	50	19	6	188.0	197.0
+Brain - Nucleus accumbens (basal ganglia)	10	254	215	105	56	21	7	213.0	214.0
+Brain - Putamen (basal ganglia)	10	217	182	42	15	4	2	72.0	182.0
+Brain - Spinal cord (cervical c-1)	10	165	163	36	12	7	1	63.0	161.0
+Brain - Substantia nigra	10	150	139	31	6	2	0	41.0	139.0
+Any eligible region	10	396	391	295	243	141	49		
+Brain - Amygdala	20	159	104	32	14	4	1	54.0	104.0
+Brain - Anterior cingulate cortex (BA24)	20	191	155	71	37	19	5	143.0	155.0
+Brain - Caudate (basal ganglia)	20	265	204	76	32	13	5	144.0	204.0
+Brain - Cerebellar Hemisphere	20	241	227	139	92	49	11	337.0	227.0
+Brain - Cerebellum	20	273	262	125	60	20	5	223.0	262.0
+Brain - Cortex	20	276	240	113	61	29	5	219.0	240.0
+Brain - Frontal Cortex (BA9)	20	218	188	112	77	51	17	320.0	188.0
+Brain - Hippocampus	20	204	142	37	14	4	1	59.0	142.0
+Brain - Hypothalamus	20	211	176	79	50	19	6	185.0	176.0
+Brain - Nucleus accumbens (basal ganglia)	20	254	178	102	56	21	7	210.0	177.0
+Brain - Putamen (basal ganglia)	20	217	130	38	13	3	2	64.0	130.0
+Brain - Spinal cord (cervical c-1)	20	165	148	36	12	7	1	63.0	147.0
+Brain - Substantia nigra	20	150	108	31	6	2	0	41.0	108.0
+Any eligible region	20	396	377	293	239	139	49		
+Brain - Amygdala	40	159	56	22	12	4	1	42.0	56.0
+Brain - Anterior cingulate cortex (BA24)	40	191	96	57	33	18	5	124.0	96.0
+Brain - Caudate (basal ganglia)	40	265	104	51	26	12	5	112.0	104.0
+Brain - Cerebellar Hemisphere	40	241	210	135	89	47	11	328.0	210.0
+Brain - Cerebellum	40	273	213	114	57	20	5	209.0	213.0
+Brain - Cortex	40	276	131	83	45	25	5	168.0	131.0
+Brain - Frontal Cortex (BA9)	40	218	157	103	73	50	17	306.0	157.0
+Brain - Hippocampus	40	204	67	25	11	4	1	44.0	67.0
+Brain - Hypothalamus	40	211	138	72	47	19	6	175.0	138.0
+Brain - Nucleus accumbens (basal ganglia)	40	254	137	92	55	21	7	199.0	137.0
+Brain - Putamen (basal ganglia)	40	217	54	27	13	3	2	53.0	54.0
+Brain - Spinal cord (cervical c-1)	40	165	109	34	12	7	1	61.0	109.0
+Brain - Substantia nigra	40	150	60	21	5	2	0	30.0	60.0
+Any eligible region	40	396	332	268	216	133	49		

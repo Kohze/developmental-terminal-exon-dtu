@@ -1,0 +1,49 @@
+sample	species	subspecies	population	sex	age_weeks	organ	study	biosample	raw_runs	source
+FR1	Mus musculus	Mus mus domesticus	France	Male	11.0	Whole brain	PRJEB54000	ERS12309394	ERR9929454,ERR9929455,ERR9929456	https://edmond.mpg.de/api/access/datafile/252309
+FR2	Mus musculus	Mus mus domesticus	France	Male	10.142857142857142	Whole brain	PRJEB54000	ERS12309395	ERR9929457,ERR9929458,ERR9929459	https://edmond.mpg.de/api/access/datafile/252309
+FR3	Mus musculus	Mus mus domesticus	France	Male	9.714285714285714	Whole brain	PRJEB54000	ERS12309396	ERR9929460,ERR9929461,ERR9929462	https://edmond.mpg.de/api/access/datafile/252309
+FR4	Mus musculus	Mus mus domesticus	France	Male	9.714285714285714	Whole brain	PRJEB54000	ERS12309397	ERR9929463,ERR9929464,ERR9929465	https://edmond.mpg.de/api/access/datafile/252309
+FR5	Mus musculus	Mus mus domesticus	France	Male	9.428571428571429	Whole brain	PRJEB54000	ERS12309398	ERR9929466,ERR9929467,ERR9929468	https://edmond.mpg.de/api/access/datafile/252309
+FR6	Mus musculus	Mus mus domesticus	France	Male	10.142857142857142	Whole brain	PRJEB54000	ERS12309399	ERR9929469,ERR9929470,ERR9929471	https://edmond.mpg.de/api/access/datafile/252309
+FR7	Mus musculus	Mus mus domesticus	France	Male	10.142857142857142	Whole brain	PRJEB54000	ERS12309400	ERR9929472,ERR9929473,ERR9929474	https://edmond.mpg.de/api/access/datafile/252309
+FR8	Mus musculus	Mus mus domesticus	France	Male	10.142857142857142	Whole brain	PRJEB54000	ERS12309401	ERR9929475,ERR9929476,ERR9929477	https://edmond.mpg.de/api/access/datafile/252309
+GE1	Mus musculus	Mus mus domesticus	Germany	Male	9.571428571428571	Whole brain	PRJEB54000	ERS12309386	ERR9929430,ERR9929431,ERR9929432	https://edmond.mpg.de/api/access/datafile/252309
+GE2	Mus musculus	Mus mus domesticus	Germany	Male	9.285714285714286	Whole brain	PRJEB54000	ERS12309387	ERR9929433,ERR9929434,ERR9929435	https://edmond.mpg.de/api/access/datafile/252309
+GE3	Mus musculus	Mus mus domesticus	Germany	Male	9.714285714285714	Whole brain	PRJEB54000	ERS12309388	ERR9929436,ERR9929437,ERR9929438	https://edmond.mpg.de/api/access/datafile/252309
+GE4	Mus musculus	Mus mus domesticus	Germany	Male	10.714285714285714	Whole brain	PRJEB54000	ERS12309389	ERR9929439,ERR9929440,ERR9929441	https://edmond.mpg.de/api/access/datafile/252309
+GE5	Mus musculus	Mus mus domesticus	Germany	Male	10.142857142857142	Whole brain	PRJEB54000	ERS12309390	ERR9929442,ERR9929443,ERR9929444	https://edmond.mpg.de/api/access/datafile/252309
+GE6	Mus musculus	Mus mus domesticus	Germany	Male	10.142857142857142	Whole brain	PRJEB54000	ERS12309391	ERR9929445,ERR9929446,ERR9929447	https://edmond.mpg.de/api/access/datafile/252309
+GE7	Mus musculus	Mus mus domesticus	Germany	Male	11.142857142857142	Whole brain	PRJEB54000	ERS12309392	ERR9929448,ERR9929449,ERR9929450	https://edmond.mpg.de/api/access/datafile/252309
+GE8	Mus musculus	Mus mus domesticus	Germany	Male	9.714285714285714	Whole brain	PRJEB54000	ERS12309393	ERR9929451,ERR9929452,ERR9929453	https://edmond.mpg.de/api/access/datafile/252309
+IR1	Mus musculus	Mus mus domesticus	Iran	Male	11.285714285714286	Whole brain	PRJEB54000	ERS12309402	ERR9929478,ERR9929479,ERR9929480	https://edmond.mpg.de/api/access/datafile/252309
+IR2	Mus musculus	Mus mus domesticus	Iran	Male	11.142857142857142	Whole brain	PRJEB54000	ERS12309403	ERR9929481,ERR9929482,ERR9929483	https://edmond.mpg.de/api/access/datafile/252309
+IR3	Mus musculus	Mus mus domesticus	Iran	Male	11.0	Whole brain	PRJEB54000	ERS12309404	ERR9929484,ERR9929485,ERR9929486	https://edmond.mpg.de/api/access/datafile/252309
+IR4	Mus musculus	Mus mus domesticus	Iran	Male	11.285714285714286	Whole brain	PRJEB54000	ERS12309405	ERR9929487,ERR9929488,ERR9929489	https://edmond.mpg.de/api/access/datafile/252309
+IR5	Mus musculus	Mus mus domesticus	Iran	Male	9.857142857142858	Whole brain	PRJEB54000	ERS12309406	ERR9929490,ERR9929491,ERR9929492	https://edmond.mpg.de/api/access/datafile/252309
+IR6	Mus musculus	Mus mus domesticus	Iran	Male	10.428571428571429	Whole brain	PRJEB54000	ERS12309407	ERR9929493,ERR9929494,ERR9929495	https://edmond.mpg.de/api/access/datafile/252309
+IR7	Mus musculus	Mus mus domesticus	Iran	Male	9.428571428571429	Whole brain	PRJEB54000	ERS12309408	ERR9929496,ERR9929497,ERR9929498	https://edmond.mpg.de/api/access/datafile/252309
+IR8	Mus musculus	Mus mus domesticus	Iran	Male	10.0	Whole brain	PRJEB54000	ERS12309409	ERR9929499,ERR9929500,ERR9929501	https://edmond.mpg.de/api/access/datafile/252309
+KA1	Mus musculus	Mus mus musculus	Kazakhstan	Male	9.571428571428571	Whole brain	PRJEB54000	ERS12309410	ERR9929502,ERR9929503,ERR9929504	https://edmond.mpg.de/api/access/datafile/252309
+KA2	Mus musculus	Mus mus musculus	Kazakhstan	Male	9.571428571428571	Whole brain	PRJEB54000	ERS12309411	ERR9929505,ERR9929506,ERR9929507	https://edmond.mpg.de/api/access/datafile/252309
+KA3	Mus musculus	Mus mus musculus	Kazakhstan	Male	9.714285714285714	Whole brain	PRJEB54000	ERS12309412	ERR9929508,ERR9929509,ERR9929510	https://edmond.mpg.de/api/access/datafile/252309
+KA4	Mus musculus	Mus mus musculus	Kazakhstan	Male	9.428571428571429	Whole brain	PRJEB54000	ERS12309413	ERR9929511,ERR9929512,ERR9929513	https://edmond.mpg.de/api/access/datafile/252309
+KA5	Mus musculus	Mus mus musculus	Kazakhstan	Male	9.428571428571429	Whole brain	PRJEB54000	ERS12309414	ERR9929514,ERR9929515,ERR9929516	https://edmond.mpg.de/api/access/datafile/252309
+KA6	Mus musculus	Mus mus musculus	Kazakhstan	Male	9.714285714285714	Whole brain	PRJEB54000	ERS12309415	ERR9929517,ERR9929518,ERR9929519	https://edmond.mpg.de/api/access/datafile/252309
+KA7	Mus musculus	Mus mus musculus	Kazakhstan	Male	10.142857142857142	Whole brain	PRJEB54000	ERS12309416	ERR9929520,ERR9929521,ERR9929522	https://edmond.mpg.de/api/access/datafile/252309
+KA8	Mus musculus	Mus mus musculus	Kazakhstan	Male	10.428571428571429	Whole brain	PRJEB54000	ERS12309417	ERR9929523,ERR9929524,ERR9929525	https://edmond.mpg.de/api/access/datafile/252309
+SL1	Mus spicilegus	-	Slovakia	Male	10.0	Whole brain	PRJEB54000	ERS12309426	ERR9929550,ERR9929551,ERR9929552	https://edmond.mpg.de/api/access/datafile/252309
+SL2	Mus spicilegus	-	Slovakia	Male	10.0	Whole brain	PRJEB54000	ERS12309427	ERR9929553,ERR9929554,ERR9929555	https://edmond.mpg.de/api/access/datafile/252309
+SL3	Mus spicilegus	-	Slovakia	Male	10.0	Whole brain	PRJEB54000	ERS12309428	ERR9929556,ERR9929557,ERR9929558	https://edmond.mpg.de/api/access/datafile/252309
+SL4	Mus spicilegus	-	Slovakia	Male	10.142857142857142	Whole brain	PRJEB54000	ERS12309429	ERR9929559,ERR9929560,ERR9929561	https://edmond.mpg.de/api/access/datafile/252309
+SP1	Mus spretus	-	Spain	Male	10.0	Whole brain	PRJEB54000	ERS12309430	ERR9929562,ERR9929563,ERR9929564	https://edmond.mpg.de/api/access/datafile/252309
+SP2	Mus spretus	-	Spain	Male	10.0	Whole brain	PRJEB54000	ERS12309431	ERR9929565,ERR9929566,ERR9929567	https://edmond.mpg.de/api/access/datafile/252309
+SP3	Mus spretus	-	Spain	Male	10.0	Whole brain	PRJEB54000	ERS12309432	ERR9929568,ERR9929569,ERR9929570	https://edmond.mpg.de/api/access/datafile/252309
+SP4	Mus spretus	-	Spain	Male	10.0	Whole brain	PRJEB54000	ERS12309433	ERR9929571,ERR9929572,ERR9929573	https://edmond.mpg.de/api/access/datafile/252309
+TA1	Mus musculus	Mus mus castaneus	Taiwan	Male	9.571428571428571	Whole brain	PRJEB54000	ERS12309418	ERR9929526,ERR9929527,ERR9929528	https://edmond.mpg.de/api/access/datafile/252309
+TA2	Mus musculus	Mus mus castaneus	Taiwan	Male	10.0	Whole brain	PRJEB54000	ERS12309419	ERR9929529,ERR9929530,ERR9929531	https://edmond.mpg.de/api/access/datafile/252309
+TA3	Mus musculus	Mus mus castaneus	Taiwan	Male	10.0	Whole brain	PRJEB54000	ERS12309420	ERR9929532,ERR9929533,ERR9929534	https://edmond.mpg.de/api/access/datafile/252309
+TA4	Mus musculus	Mus mus castaneus	Taiwan	Male	10.428571428571429	Whole brain	PRJEB54000	ERS12309421	ERR9929535,ERR9929536,ERR9929537	https://edmond.mpg.de/api/access/datafile/252309
+TA5	Mus musculus	Mus mus castaneus	Taiwan	Male	10.0	Whole brain	PRJEB54000	ERS12309422	ERR9929538,ERR9929539,ERR9929540	https://edmond.mpg.de/api/access/datafile/252309
+TA6	Mus musculus	Mus mus castaneus	Taiwan	Male	10.0	Whole brain	PRJEB54000	ERS12309423	ERR9929541,ERR9929542,ERR9929543	https://edmond.mpg.de/api/access/datafile/252309
+TA7	Mus musculus	Mus mus castaneus	Taiwan	Male	9.714285714285714	Whole brain	PRJEB54000	ERS12309424	ERR9929544,ERR9929545,ERR9929546	https://edmond.mpg.de/api/access/datafile/252309
+TA8	Mus musculus	Mus mus castaneus	Taiwan	Male	10.0	Whole brain	PRJEB54000	ERS12309425	ERR9929547,ERR9929548,ERR9929549	https://edmond.mpg.de/api/access/datafile/252309

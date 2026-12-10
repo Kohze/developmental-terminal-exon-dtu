@@ -1,10 +1,45 @@
 authors	title	journal	year	url
-Reese F, Williams B, Balderrama-Gutierrez G, Wyman D et al.	The ENCODE4 long-read RNA-seq collection reveals distinct classes of transcript structure diversity.	bioRxiv : the preprint server for biology	2023	https://doi.org/10.1101/2023.05.15.540865
-Kennedy D, French J, Guitard E, Ru K et al.	Characterization of G3BPs: tissue specific expression, chromosomal localisation and rasGAP(120) binding studies.	Journal of cellular biochemistry	2001	https://doi.org/10.1002/jcb.1277
-Joglekar A, Hu W, Zhang B, Narykov O et al.	Single-cell long-read sequencing-based mapping reveals specialized splicing patterns in developing and adult mouse and human brain.	Nature neuroscience	2024	https://doi.org/10.1038/s41593-024-01616-4
-Harb K, Richter M, Neelagandan N, Magrinelli E et al.	Pum2 and TDP-43 refine area-specific cytoarchitecture post-mitotically and modulate translation of Sox5, Bcl11b, and Rorb mRNAs in developing mouse neocortex.	eLife	2022	https://doi.org/10.7554/elife.55199
-Pardo-Palacios FJ, Wang D, Reese F, Diekhans M et al.	Systematic assessment of long-read RNA-seq methods for transcript identification and quantification.	Nature methods	2024	https://doi.org/10.1038/s41592-024-02298-3
-Frankish A, Diekhans M, Jungreis I, Lagarde J et al.	GENCODE 2021.	Nucleic acids research	2021	https://doi.org/10.1093/nar/gkaa1087
-Herrmann CJ, Schmidt R, Kanitz A, Artimo P, Gruber AJ, Zavolan M	PolyASite 2.0: a consolidated atlas of polyadenylation sites from 3′ end sequencing.	Nucleic Acids Research	2020	https://doi.org/10.1093/nar/gkz918
-Moon Y, Herrmann CJ, Mironov A, Zavolan M	PolyASite v3.0: a multi-species atlas of polyadenylation sites inferred from single-cell RNA-sequencing data.	Nucleic Acids Research	2025	https://doi.org/10.1093/nar/gkae1043
-Hardwick SA, Hu W, Joglekar A, Fan L et al.	Single-nuclei isoform RNA sequencing unlocks barcoded exon connectivity in frozen brain tissue.	Nature Biotechnology	2022	https://doi.org/10.1038/s41587-022-01231-3
+Wang ET, Sandberg R, Luo S et al.	Alternative isoform regulation in human tissue transcriptomes	Nature	2008	https://doi.org/10.1038/nature07509
+Merkin J, Russell C, Chen P, Burge CB.	Evolutionary Dynamics of Gene and Isoform Regulation in Mammalian Tissues	Science	2012	https://doi.org/10.1126/science.1228186
+Mazin PV, Khaitovich P, Cardoso-Moreira M, Kaessmann H.	Alternative splicing during mammalian organ development	Nature Genetics	2021	https://doi.org/10.1038/s41588-021-00851-w
+Ji Z, Lee JY, Pan Z, Jiang B, Tian B.	Progressive lengthening of 3′ untranslated regions of mRNAs by alternative polyadenylation during mouse embryonic development	Proceedings of the National Academy of Sciences	2009	https://doi.org/10.1073/pnas.0900028106
+Miura P, Shenker S, Andreu-Agullo C, Westholm JO, Lai EC.	Widespread and extensive lengthening of 3′ UTRs in the mammalian brain	Genome Research	2013	https://doi.org/10.1101/gr.146886.112
+Pal S, Gupta R, Kim H et al.	Alternative transcription exceeds alternative splicing in generating the transcriptome diversity of cerebellar development	Genome Research	2011	https://doi.org/10.1101/gr.120535.111
+Reese F, Williams B, Balderrama-Gutierrez G et al.	The ENCODE4 long-read RNA-seq collection reveals distinct classes of transcript structure diversity	bioRxiv (preprint)	2023	https://doi.org/10.1101/2023.05.15.540865
+Joglekar A, Hu W, Zhang B et al.	Single-cell long-read sequencing-based mapping reveals specialized splicing patterns in developing and adult mouse and human brain	Nature Neuroscience	2024	https://doi.org/10.1038/s41593-024-01616-4
+Kennedy D, French J, Guitard E, Ru K, Tocque B, Mattick J.	Characterization of G3BPs: Tissue specific expression, chromosomal localisation and rasGAP120 binding studies	Journal of Cellular Biochemistry	2002	https://doi.org/10.1002/jcb.1277
+Herrmann CJ, Schmidt R, Kanitz A, Artimo P, Gruber AJ, Zavolan M.	PolyASite 2.0: a consolidated atlas of polyadenylation sites from 3′ end sequencing	Nucleic Acids Research	2020	https://doi.org/10.1093/nar/gkz918
+Moon Y, Herrmann CJ, Mironov A, Zavolan M.	PolyASite v3.0: a multi-species atlas of polyadenylation sites inferred from single-cell RNA-sequencing data	Nucleic Acids Research	2025	https://doi.org/10.1093/nar/gkae1043
+Hardwick SA, Hu W, Joglekar A et al.	Single-nuclei isoform RNA sequencing unlocks barcoded exon connectivity in frozen brain tissue	Nature Biotechnology	2022	https://doi.org/10.1038/s41587-022-01231-3
+Gupta I, Collier PG, Haase B et al.	Single-cell isoform RNA sequencing characterizes isoforms in thousands of cerebellar cells	Nature Biotechnology	2018	https://doi.org/10.1038/nbt.4259
+Joglekar A, Prjibelski A, Mahfouz A et al.	A spatially resolved brain region- and cell type-specific isoform atlas of the postnatal mouse brain	Nature Communications	2021	https://doi.org/10.1038/s41467-020-20343-5
+Foord C, Prjibelski AD, Hu W et al.	A spatial long-read approach at near-single-cell resolution reveals developmental regulation of splicing and polyadenylation sites in distinct cortical layers and cell types	Nature Communications	2025	https://doi.org/10.1038/s41467-025-63301-9
+Nan J, Boix CA, Shi S et al.	Single-cell profiling and genetic regulation of alternative polyadenylation in the human brain	Nature Genetics	2026	https://doi.org/10.1038/s41588-026-02758-w
+Sison SL, Zampa F, Kofman ER et al.	Single-cell and isoform-specific translational profiling of the mouse brain	Nature	2026	https://doi.org/10.1038/s41586-026-10118-1
+Papastamoulis P, Rattray M.	Bayesian estimation of differential transcript usage from RNA-seq data	Statistical Applications in Genetics and Molecular Biology	2017	https://doi.org/10.1515/sagmb-2017-0005
+Soneson C, Matthes KL, Nowicka M, Law CW, Robinson MD.	Isoform prefiltering improves performance of count-based methods for analysis of differential transcript usage	Genome Biology	2016	https://doi.org/10.1186/s13059-015-0862-3
+Pimentel H, Bray NL, Puente S, Melsted P, Pachter L.	Differential analysis of RNA-seq incorporating quantification uncertainty	Nature Methods	2017	https://doi.org/10.1038/nmeth.4324
+Anders S, Reyes A, Huber W.	Detecting differential usage of exons from RNA-seq data	Genome Research	2012	https://doi.org/10.1101/gr.133744.111
+Vaquero-Garcia J, Barrera A, Gazzara MR et al.	A new view of transcriptome complexity and regulation through the lens of local splicing variations	eLife	2016	https://doi.org/10.7554/elife.11752
+Frankish A, Diekhans M, Jungreis I et al.	GENCODE 2021	Nucleic Acids Research	2021	https://doi.org/10.1093/nar/gkaa1087
+O'Leary NA, Wright MW, Brister JR et al.	Reference sequence (RefSeq) database at NCBI: current status, taxonomic expansion, and functional annotation	Nucleic Acids Research	2016	https://doi.org/10.1093/nar/gkv1189
+Pardo-Palacios FJ, Wang D, Reese F et al.	Systematic assessment of long-read RNA-seq methods for transcript identification and quantification	Nature Methods	2024	https://doi.org/10.1038/s41592-024-02298-3
+Tardaguila M, de la Fuente L, Marti C et al.	SQANTI: extensive characterization of long-read transcript sequences for quality control in full-length transcriptome identification and quantification	Genome Research	2018	https://doi.org/10.1101/gr.222976.117
+Pardo-Palacios FJ, Arzalluz-Luque A, Kondratova L et al.	SQANTI3: curation of long-read transcriptomes for accurate identification of known and novel isoforms	Nature Methods	2024	https://doi.org/10.1038/s41592-024-02229-2
+Nam DK, Lee S, Zhou G et al.	Oligo(dT) primer generates a high frequency of truncated cDNAs through internal poly(A) priming during reverse transcription	Proceedings of the National Academy of Sciences	2002	https://doi.org/10.1073/pnas.092140899
+Derti A, Garrett-Engele P, MacIsaac KD et al.	A quantitative atlas of polyadenylation in five mammals	Genome Research	2012	https://doi.org/10.1101/gr.132563.111
+Hoque M, Ji Z, Zheng D et al.	Analysis of alternative cleavage and polyadenylation by 3′ region extraction and deep sequencing	Nature Methods	2013	https://doi.org/10.1038/nmeth.2288
+Li H, Handsaker B, Wysoker A et al.	The Sequence Alignment/Map format and SAMtools	Bioinformatics	2009	https://doi.org/10.1093/bioinformatics/btp352
+Mantel N, Haenszel W.	Statistical Aspects of the Analysis of Data From Retrospective Studies of Disease	JNCI: Journal of the National Cancer Institute	1959	https://doi.org/10.1093/jnci/22.4.719
+Harb K, Richter M, Neelagandan N et al.	Pum2 and TDP-43 refine area-specific cytoarchitecture post-mitotically and modulate translation of Sox5, Bcl11b, and Rorb mRNAs in developing mouse neocortex	eLife	2022	https://doi.org/10.7554/elife.55199
+Ruan X, Hu K, Yang Y et al.	Cell-Type–Specific Splicing of Transcription Regulators and Ptbp1 by Rbfox1/2/3 in the Developing Neocortex	The Journal of Neuroscience	2025	https://doi.org/10.1523/jneurosci.0822-24.2024
+Li H.	Minimap2: pairwise alignment for nucleotide sequences	Bioinformatics	2018	https://doi.org/10.1093/bioinformatics/bty191
+The UniProt Consortium, Bateman A, Martin MJ et al.	UniProt: the Universal Protein Knowledgebase in 2025	Nucleic Acids Research	2025	https://doi.org/10.1093/nar/gkae1010
+Aguzzoli Heberle B, Ebbert M.	Alzheimer's Disease Long-Read RNAseq Website Data for Download	Zenodo dataset	2025	https://doi.org/10.5281/ZENODO.17583562
+Chen Y, Sim A, Wan YK et al.	Context-aware transcript quantification from long-read RNA-seq data with Bambu	Nature Methods	2023	https://doi.org/10.1038/s41592-023-01908-w
+Aguzzoli Heberle B, Brandon JA, Page ML et al.	Mapping medically relevant RNA isoform diversity in the aged human frontal cortex with deep long-read RNA-seq	Nature Biotechnology	2025	https://doi.org/10.1038/s41587-024-02245-9
+Wang YE, Guliyev J, Ihn SSJ et al.	RanBP2-dependent SUMOylation of G3BP2 inhibits formation, and promotes disassembly, of stress granules	Molecular Biology of the Cell	2026	https://doi.org/10.1091/mbc.e25-03-0135
+Zhang W, Guenther A, Gao Y et al.	Full-length RNA transcript sequencing traces brain isoform diversity in house mouse natural populations	Genome Research	2024	https://doi.org/10.1101/gr.279166.124
+Wilks C, Zheng SC, Chen FY et al.	recount3: summaries and queries for large-scale RNA-seq expression and splicing	Genome Biology	2021	https://doi.org/10.1186/s13059-021-02533-6
+Sessegolo C, Cruaud C, Da Silva C et al.	Transcriptome profiling of mouse samples using nanopore sequencing of cDNA and RNA molecules	Scientific Reports	2019	https://doi.org/10.1038/s41598-019-51470-9
+Yu F, Kong AT, Hsiao Y, Nesvizhskii AI.	PepCentric Enables Fast Repository-Scale Proteogenomics Searches	bioRxiv (preprint)	2025	https://doi.org/10.1101/2025.02.24.639867

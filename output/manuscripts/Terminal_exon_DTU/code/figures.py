@@ -292,7 +292,9 @@ def terminal():
         b.scatter(pt,i,c=RED if i==0 else NAVY)
     b.axvline(1,c='.6',ls='--');b.set(xscale='log',yticks=range(4),yticklabels=['All reads pooled','File-stratified','Muscle files','Hippocampal files'],xlabel='Distal vs proximal inclusion odds ratio',title='B   Tissue and library composition');b.set_xticks([.5,.75,1,1.5],['0.50','0.75','1.00','1.50']);b.invert_yaxis()
     save(fig,'g3bp2_phase','Independent long-read alignments resolve combinations in individual libraries','Both splice routes occur at both termini in every file. The odds-ratio intervals are conditional read-level intervals after stratifying by file. The unadjusted pooled value is shown for comparison.')
-    index()
+    # In the two-edition package this script draws only part of the expanded set.
+    if not (folder/'expanded_figures.tsv').exists():
+        index()
 
 
 if __name__=='__main__':
