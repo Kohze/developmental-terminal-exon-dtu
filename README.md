@@ -6,7 +6,7 @@ Robin Gounder¹, Samuel Schmidt¹˒²
 Correspondence: [robin@vaionex.com](mailto:robin@vaionex.com)  
 10 December 2026
 
-[Read the paper](output/manuscripts/Terminal_exon_DTU/article.pdf) · [Editable manuscript](output/manuscripts/Terminal_exon_DTU/manuscript.md) · [LaTeX source](output/manuscripts/Terminal_exon_DTU/article.tex)
+[Read the paper](output/manuscripts/Terminal_exon_DTU.pdf) · [Editable manuscript](output/manuscripts/Terminal_exon_DTU/manuscript.md) · [LaTeX source](output/manuscripts/Terminal_exon_DTU.tex)
 
 Seventeen developmental transcript configurations separate an internal cassette from nested last-exon ends. The best-supported example, *G3bp2*, carries both splice routes at more than one end.
 
@@ -14,11 +14,11 @@ Seventeen developmental transcript configurations separate an internal cassette 
 
 Main Figure 4 compares cortical inclusion across cell classes and separates all-barcode sampling from class-specific tag recovery. The paper package contains the archive checksums, barcode denominators and recount script.
 
-Figure 1 compares pooled and file-stratified odds with exact coding sequences and the two end definitions. The [expanded edition](output/manuscripts/Terminal_exon_DTU/expanded.pdf) includes the complete screen and file-by-file evidence.
+Figure 1 compares pooled and file-stratified odds with exact coding sequences and the two end definitions. The [expanded edition](output/manuscripts/Terminal_exon_DTU_full.pdf) includes the complete screen and file-by-file evidence.
 
 Figure 5 compares exact coding sequences in embryonic mouse cortex and ENCODE with support for the homologous 119-nt bypass in the human frontal cortex. One embryonic mouse record contains the 347-amino-acid coding sequence. The human bypass models have full-length support in 17 of 115 libraries.
 
-In a separate adult wild-mouse dataset, 23 of 48 animals contributed a consensus transcript containing the 119-nt bypass. The [animal-level analysis](output/manuscripts/Terminal_exon_DTU/individual_recurrence.pdf) reports splice routes and terminal ends. The [expanded edition](output/manuscripts/Terminal_exon_DTU/expanded.pdf) includes the complete screen.
+In a separate adult wild-mouse dataset, 23 of 48 animals contributed a consensus transcript containing the 119-nt bypass. The [animal-level analysis](output/manuscripts/Terminal_exon_DTU/individual_recurrence.pdf) reports splice routes and terminal ends. The [expanded edition](output/manuscripts/Terminal_exon_DTU_full.pdf) includes the complete screen.
 
 ## Figures and data
 

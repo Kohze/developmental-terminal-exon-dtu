@@ -204,8 +204,7 @@ Known G3BP2 isoforms can differ in SUMOylation.<sup><a href="#ref-30">30</a></su
 
 ## Methods and reproducibility
 
-**Data and code availability.** Figure source data, analysis scripts and supplementary material are available at  
-[https://github.com/Kohze/developmental-terminal-exon-dtu](https://github.com/Kohze/developmental-terminal-exon-dtu).
+**Data and code availability.** The [source tables](https://github.com/Kohze/developmental-terminal-exon-dtu/tree/a2d2b596ef7f99b44fd22aa7102a53195a6d9c2b/output/manuscripts/Terminal_exon_DTU/source_data), [analysis scripts](https://github.com/Kohze/developmental-terminal-exon-dtu/tree/a2d2b596ef7f99b44fd22aa7102a53195a6d9c2b/output/manuscripts/Terminal_exon_DTU/code) and [reproduction guide](https://github.com/Kohze/developmental-terminal-exon-dtu/blob/a2d2b596ef7f99b44fd22aa7102a53195a6d9c2b/output/manuscripts/Terminal_exon_DTU/README.md) are available at <https://github.com/Kohze/developmental-terminal-exon-dtu>.
 
 Transcript-level DTU methods estimate changes in relative isoform abundance. Their estimates depend on which isoforms enter the analysis and on uncertainty in assigning reads to transcripts.<sup><a href="#ref-32">32</a>,<a href="#ref-33">33</a>,<a href="#ref-34">34</a></sup> Exon-usage tests and local splice graphs instead quantify evidence at exons or junctions.<sup><a href="#ref-35">35</a>,<a href="#ref-36">36</a></sup> We use these distinctions to define the unit of evidence at each stage. The screen selects a pair of transcript models, the splice test requires junction-spanning reads, and the joint test requires both features on the same RNA.
 
