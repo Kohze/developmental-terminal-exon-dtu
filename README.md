@@ -1,12 +1,16 @@
 # Distinguishing internal splice choice from RNA end usage in developmental transcript switching
 
-Robin Gounder¹, Samuel Schmidt¹˒²  
-¹Vaionex Corporation  
-²Cornell University  
-Correspondence: [robin@vaionex.com](mailto:robin@vaionex.com)  
-10 December 2026
+Robin Gounder and Samuel Schmidt
 
-[Read the paper](output/manuscripts/Terminal_exon_DTU.pdf) · [Editable manuscript](output/manuscripts/Terminal_exon_DTU/manuscript.md) · [LaTeX source](output/manuscripts/Terminal_exon_DTU.tex)
+[Current paper](preprint/article.pdf) · [LaTeX source](preprint/article.tex) · [Reproduction guide](preprint/README.md) · [Versioned release](https://github.com/Kohze/developmental-terminal-exon-dtu/releases/tag/preprint-v1)
+
+The current manuscript, its figures and the additional analyses are in [preprint](preprint/). The release includes the print PDF, a ZIP of that directory and SHA-256 checksums. The release tag identifies the repository revision with the supporting study files. Please cite this version when using these analyses.
+
+## Previous edition and supporting resources
+
+The output directory preserves the earlier editions and underlying data. The instructions below apply to those files. Current build instructions are in [preprint](preprint/README.md).
+
+[Previous short edition](output/manuscripts/Terminal_exon_DTU.pdf) · [Editable manuscript](output/manuscripts/Terminal_exon_DTU/manuscript.md) · [LaTeX source](output/manuscripts/Terminal_exon_DTU.tex)
 
 Seventeen developmental transcript configurations separate an internal cassette from nested last-exon ends. The best-supported example, *G3bp2*, carries both splice routes at more than one end.
 
@@ -20,13 +24,13 @@ Figure 5 compares exact coding sequences in embryonic mouse cortex and ENCODE wi
 
 In a separate adult wild-mouse dataset, 23 of 48 animals contributed a consensus transcript containing the 119-nt bypass. The [animal-level analysis](output/manuscripts/Terminal_exon_DTU/individual_recurrence.pdf) reports splice routes and terminal ends. The [expanded edition](output/manuscripts/Terminal_exon_DTU_full.pdf) includes the complete screen.
 
-## Figures and data
+### Figures and data
 
 [Supplementary figures](output/manuscripts/Terminal_exon_DTU/supplementary_figures.pdf) · [Supplementary tables](output/manuscripts/Terminal_exon_DTU/supplementary_tables.pdf) · [Source tables](output/manuscripts/Terminal_exon_DTU/source_data/) · [Methods and reproduction guide](output/manuscripts/Terminal_exon_DTU/README.md)
 
 The [neural-tube counts and mouse and human exon match](output/manuscripts/Terminal_exon_DTU/README.md#development-of-the-99-nt-g3bp2-cassette) document the developmental change at both boundaries. The [per-animal and human donor analysis](output/manuscripts/Terminal_exon_DTU/README.md#individual-level-recurrence-and-peptide-evidence) can be rebuilt from the released extracts.
 
-## Reproduce the principal sensitivity analysis
+### Reproduce the principal sensitivity analysis
 
 From the repository root, with Python, NumPy and pandas installed, run the following command. It reads the deposited measurements and writes the derived tables in the source-data directory.
 
